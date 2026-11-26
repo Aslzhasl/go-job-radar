@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""Collect fresh Go/Golang backend vacancies from job boards, drop ones already
+seen, and write data/candidates/latest.json for the morning digest.
+
+Standard library only. Every source is optional: a failing source is logged
+in the output and the rest still run.
+"""
+import datetime as dt
+import html
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+UA = "go-job-radar/1.0 (personal job search script)"
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+SEEN_PATH = os.path.join(DATA, "seen.json")
+KEEP_SEEN_DAYS = 120
+
+GO_RE = re.compile(r"(?<![a-zа-я])(golang|go|го)(?![a-zа-я])|go-?разраб|go-?developer|go-?engineer", re.I)
+EXCLUDE_RE = re.compile(r"junior|trainee|intern|стаж[её]р|джун|frontend|фронтенд|android|ios\b|qa\b|тестировщик|1с|1c|designer|дизайнер|sales|продаж", re.I)
+STRIP_TAGS = re.compile(r"<[^>]+>")
+
+
+def clean(text, limit=600):
+    text = html.unescape(STRIP_TAGS.sub(" ", text or ""))
+    text = re.sub(r"\s+", " ", text).strip()
+    return text[:limit]
+
+
+def get(url, accept="application/json"):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
+
+
+def is_go_role(title, body=""):
+    if EXCLUDE_RE.search(title):
+        return False
+    return bool(GO_RE.search(title)) or bool(re.search(r"\bgolang\b", body, re.I) and re.search(r"backend|бэкенд|бекенд", title, re.I))
+
+
+# ---------- sources ----------
+
+def hh(params, tag):
+    base = "https://api.hh.ru/vacancies?"
+    q = {"text": "golang OR go-разработчик OR \"go developer\" OR \"go engineer\" OR \"go backend\"",
+         "search_field": "name", "period": 3, "per_page": 100, "order_by": "publication_time"}
+    q.update(params)
+    data = json.loads(get(base + urllib.parse.urlencode(q)))
+    out = []
+    for v in data.get("items", []):
+        sal = v.get("salary") or {}
+        salary = ""
+        if sal:
+            salary = f"{sal.get('from') or ''}–{sal.get('to') or ''} {sal.get('currency') or ''} {'gross' if sal.get('gross') else 'net'}".strip("– ")
+        snip = v.get("snippet") or {}
+        out.append({
+            "id": f"hh:{v['id']}",
+            "source": tag,
+            "title": v.get("name", ""),
+            "company": (v.get("employer") or {}).get("name", ""),
+            "location": (v.get("area") or {}).get("name", ""),
+            "format": ", ".join(x.get("name", "") for x in (v.get("work_format") or [])) or (v.get("schedule") or {}).get("name", ""),
+            "experience": (v.get("experience") or {}).get("name", ""),
+            "salary": salary,
+            "published": (v.get("published_at") or "")[:10],
+            "url": v.get("alternate_url", ""),
+            "summary": clean(f"{snip.get('requirement') or ''} {snip.get('responsibility') or ''}"),
+        })
+    return out
+
+
+def rss(url, tag, need_go_filter=True):
+    root = ET.fromstring(get(url, accept="application/rss+xml, application/xml, text/xml"))
+    out = []
+    for it in root.iter("item"):
+        title = clean(it.findtext("title"), 200)
+        link = (it.findtext("link") or "").strip()
+        desc = clean(it.findtext("description"))
+        if need_go_filter and not is_go_role(title, desc):
+            continue
+        pub = it.findtext("pubDate") or ""
+        try:
+            pub = dt.datetime.strptime(pub[:25].strip(), "%a, %d %b %Y %H:%M:%S").date().isoformat()
+        except ValueError:
+            pub = pub[:16]
+        out.append({"id": f"{tag}:{link}", "source": tag, "title": title, "company": "",
+                    "location": "", "format": "", "experience": "", "salary": "",
+                    "published": pub, "url": link, "summary": desc})
+    return out
+
+
+def remotive():
+    data = json.loads(get("https://remotive.com/api/remote-jobs?search=golang&limit=100"))
+    out = []
+    for j in data.get("jobs", []):
+        if not is_go_role(j.get("title", ""), j.get("description", "")):
+            continue
+        out.append({"id": f"remotive:{j['id']}", "source": "remotive", "title": j.get("title", ""),
+                    "company": j.get("company_name", ""), "location": j.get("candidate_required_location", ""),
+                    "format": "remote", "experience": "", "salary": j.get("salary", ""),
+                    "published": (j.get("publication_date") or "")[:10], "url": j.get("url", ""),
+                    "summary": clean(j.get("description"))})
+    return out
+
+
+def remoteok():
+    data = json.loads(get("https://remoteok.com/api?tag=golang"))
+    out = []
+    for j in data[1:]:
+        if not is_go_role(j.get("position", ""), j.get("description", "")):
+            continue
+        sal = f"{j.get('salary_min') or ''}–{j.get('salary_max') or ''} USD" if j.get("salary_min") else ""
+        out.append({"id": f"remoteok:{j.get('id')}", "source": "remoteok", "title": j.get("position", ""),
+                    "company": j.get("company", ""), "location": j.get("location", ""), "format": "remote",
+                    "experience": "", "salary": sal, "published": (j.get("date") or "")[:10],
+                    "url": j.get("url", ""), "summary": clean(j.get("description"))})
+    return out
+
+
+SOURCES = [
+    ("hh.kz (Казахстан)", lambda: hh({"area": 40}, "hh.kz")),
+    ("hh (удалённо, любая страна)", lambda: hh({"work_format": "REMOTE"}, "hh-remote")),
+    ("Habr Career", lambda: rss("https://career.habr.com/vacancies/rss?q=golang&type=all&sort=date", "habr")),
+    ("Djinni", lambda: rss("https://djinni.co/jobs/rss/?primary_keyword=Golang", "djinni", need_go_filter=False)),
+    ("We Work Remotely", lambda: rss("https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss", "wwr")),
+    ("Remotive", remotive),
+    ("RemoteOK", remoteok),
+]
+
+
+def main():
+    today = dt.date.today().isoformat()
+    os.makedirs(os.path.join(DATA, "candidates"), exist_ok=True)
+    try:
+        with open(SEEN_PATH) as f:
+            seen = json.load(f)
+    except FileNotFoundError:
+        seen = {}
+
+    fresh, report = [], []
+    for name, fn in SOURCES:
+        try:
+            items = fn()
+        except Exception as e:  # noqa: BLE001 - one bad source must not stop the run
+            report.append({"source": name, "ok": False, "error": f"{type(e).__name__}: {e}"[:300]})
+            continue
+        new = [i for i in items if i["id"] not in seen and i["url"]]
+        for i in new:
+            seen[i["id"]] = today
+        fresh.extend(new)
+        report.append({"source": name, "ok": True, "found": len(items), "new": len(new)})
+
+    # same vacancy from two hh queries: keep one
+    uniq, ids = [], set()
+    for i in fresh:
+        if i["id"] not in ids:
+            ids.add(i["id"])
+            uniq.append(i)
+
+    cutoff = (dt.date.today() - dt.timedelta(days=KEEP_SEEN_DAYS)).isoformat()
+    seen = {k: v for k, v in seen.items() if v >= cutoff}
+
+    out = {"date": today, "sources": report, "count": len(uniq), "vacancies": uniq}
+    for path in (os.path.join(DATA, "candidates", f"{today}.json"), os.path.join(DATA, "candidates", "latest.json")):
+        with open(path, "w") as f:
+            json.dump(out, f, ensure_ascii=False, indent=1)
+    with open(SEEN_PATH, "w") as f:
+        json.dump(seen, f, ensure_ascii=False, indent=0, sort_keys=True)
+
+    for r in report:
+        print(r)
+    print(f"{len(uniq)} new vacancies")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
