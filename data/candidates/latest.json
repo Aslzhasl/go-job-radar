@@ -4,24 +4,24 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1795910716787e55f2f3356ef429a001\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1795953551695dcfe43fcb8228918000\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1795910717355995b29053df30cd1003\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1795953552397c40b87366580a583005\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
    "found": 17,
-   "new": 17
+   "new": 0
   },
   {
    "source": "Djinni",
    "ok": true,
-   "found": 16,
-   "new": 16
+   "found": 15,
+   "new": 0
   },
   {
    "source": "We Work Remotely",
@@ -39,7 +39,7 @@
    "source": "RemoteOK",
    "ok": true,
    "found": 5,
-   "new": 5
+   "new": 0
   }
  ],
  "count": 38,
