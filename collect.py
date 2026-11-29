@@ -13,6 +13,7 @@ import re
 import sys
 import urllib.parse
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 
 UA = "go-job-radar/1.0 (personal job search script)"
@@ -31,10 +32,16 @@ def clean(text, limit=600):
     return text[:limit]
 
 
-def get(url, accept="application/json"):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+def get(url, accept="application/json", extra=None):
+    headers = {"User-Agent": UA, "Accept": accept}
+    headers.update(extra or {})
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        body = e.read()[:300].decode("utf-8", "replace")
+        raise RuntimeError(f"HTTP {e.code}: {body}") from None
 
 
 def is_go_role(title, body=""):
@@ -50,7 +57,7 @@ def hh(params, tag):
     q = {"text": "golang OR go-разработчик OR \"go developer\" OR \"go engineer\" OR \"go backend\"",
          "search_field": "name", "period": 3, "per_page": 100, "order_by": "publication_time"}
     q.update(params)
-    data = json.loads(get(base + urllib.parse.urlencode(q)))
+    data = json.loads(get(base + urllib.parse.urlencode(q), extra={"HH-User-Agent": UA}))
     out = []
     for v in data.get("items", []):
         sal = v.get("salary") or {}
@@ -81,7 +88,7 @@ def rss(url, tag, need_go_filter=True):
         title = clean(it.findtext("title"), 200)
         link = (it.findtext("link") or "").strip()
         desc = clean(it.findtext("description"))
-        if need_go_filter and not is_go_role(title, desc):
+        if need_go_filter and not (is_go_role(title, desc) or (re.search(r"\bgolang\b|\bgo\b(?! to)", desc, re.I) and not EXCLUDE_RE.search(title))):
             continue
         pub = it.findtext("pubDate") or ""
         try:
@@ -98,7 +105,7 @@ def remotive():
     data = json.loads(get("https://remotive.com/api/remote-jobs?search=golang&limit=100"))
     out = []
     for j in data.get("jobs", []):
-        if not is_go_role(j.get("title", ""), j.get("description", "")):
+        if EXCLUDE_RE.search(j.get("title", "")):
             continue
         out.append({"id": f"remotive:{j['id']}", "source": "remotive", "title": j.get("title", ""),
                     "company": j.get("company_name", ""), "location": j.get("candidate_required_location", ""),
@@ -112,7 +119,7 @@ def remoteok():
     data = json.loads(get("https://remoteok.com/api?tag=golang"))
     out = []
     for j in data[1:]:
-        if not is_go_role(j.get("position", ""), j.get("description", "")):
+        if EXCLUDE_RE.search(j.get("position", "")):
             continue
         sal = f"{j.get('salary_min') or ''}–{j.get('salary_max') or ''} USD" if j.get("salary_min") else ""
         out.append({"id": f"remoteok:{j.get('id')}", "source": "remoteok", "title": j.get("position", ""),
