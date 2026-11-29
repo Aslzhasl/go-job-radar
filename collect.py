@@ -47,7 +47,11 @@ def get(url, accept="application/json", extra=None):
 def is_go_role(title, body=""):
     if EXCLUDE_RE.search(title):
         return False
-    return bool(GO_RE.search(title)) or bool(re.search(r"\bgolang\b", body, re.I) and re.search(r"backend|бэкенд|бекенд", title, re.I))
+    if GO_RE.search(title):
+        return True
+    eng_title = re.search(r"backend|back-end|бэкенд|бекенд|software engineer|platform engineer", title, re.I)
+    go_in_text = re.search(r"\bgolang\b|\bGo\b(?=[ ,/)(.])", body)
+    return bool(eng_title and go_in_text)
 
 
 # ---------- sources ----------
@@ -88,7 +92,7 @@ def rss(url, tag, need_go_filter=True):
         title = clean(it.findtext("title"), 200)
         link = (it.findtext("link") or "").strip()
         desc = clean(it.findtext("description"))
-        if need_go_filter and not (is_go_role(title, desc) or (re.search(r"\bgolang\b|\bgo\b(?! to)", desc, re.I) and not EXCLUDE_RE.search(title))):
+        if need_go_filter and not is_go_role(title, desc):
             continue
         pub = it.findtext("pubDate") or ""
         try:
@@ -105,7 +109,7 @@ def remotive():
     data = json.loads(get("https://remotive.com/api/remote-jobs?search=golang&limit=100"))
     out = []
     for j in data.get("jobs", []):
-        if EXCLUDE_RE.search(j.get("title", "")):
+        if not is_go_role(j.get("title", ""), j.get("description", "")):
             continue
         out.append({"id": f"remotive:{j['id']}", "source": "remotive", "title": j.get("title", ""),
                     "company": j.get("company_name", ""), "location": j.get("candidate_required_location", ""),
@@ -119,7 +123,7 @@ def remoteok():
     data = json.loads(get("https://remoteok.com/api?tag=golang"))
     out = []
     for j in data[1:]:
-        if EXCLUDE_RE.search(j.get("position", "")):
+        if not is_go_role(j.get("position", ""), j.get("description", "")):
             continue
         sal = f"{j.get('salary_min') or ''}–{j.get('salary_max') or ''} USD" if j.get("salary_min") else ""
         out.append({"id": f"remoteok:{j.get('id')}", "source": "remoteok", "title": j.get("position", ""),
@@ -171,6 +175,13 @@ def main():
 
     cutoff = (dt.date.today() - dt.timedelta(days=KEEP_SEEN_DAYS)).isoformat()
     seen = {k: v for k, v in seen.items() if v >= cutoff}
+
+    # a second run on the same day adds to that day's file instead of replacing it
+    dated = os.path.join(DATA, "candidates", f"{today}.json")
+    if os.path.exists(dated):
+        with open(dated) as f:
+            earlier = json.load(f).get("vacancies", [])
+        uniq = earlier + [i for i in uniq if i["id"] not in {e["id"] for e in earlier}]
 
     out = {"date": today, "sources": report, "count": len(uniq), "vacancies": uniq}
     for path in (os.path.join(DATA, "candidates", f"{today}.json"), os.path.join(DATA, "candidates", "latest.json")):
