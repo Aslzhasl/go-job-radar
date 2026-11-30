@@ -1,6 +1,6 @@
 # go-job-radar
 
-Every morning at 08:17 Almaty time a GitHub Actions job collects fresh Go/Golang
+Every 6 hours a GitHub Actions job collects fresh Go/Golang
 backend vacancies, drops the ones already seen, and commits them to
 `data/candidates/latest.json` (plus a dated copy). At 08:50 Claude reads that
 file, picks the best matches for the CV, and writes the cover letters.

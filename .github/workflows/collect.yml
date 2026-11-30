@@ -2,7 +2,9 @@ name: collect-go-jobs
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # 08:17 Asia/Almaty, before the 08:50 digest
+    # GitHub often delays scheduled runs by hours, so run every 6 hours;
+    # seen.json keeps each vacancy to a single appearance.
+    - cron: "17 */6 * * *"
   workflow_dispatch:
 
 permissions:
