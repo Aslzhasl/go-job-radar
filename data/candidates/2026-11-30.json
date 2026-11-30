@@ -4,18 +4,18 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179601069166021410f9f90e1b531007\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179606693011841c5fb180303b206008\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796010692102c5718cb36e16ed3d001\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796066930667fc8945857141a803001\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
-   "found": 17,
-   "new": 0
+   "found": 18,
+   "new": 1
   },
   {
    "source": "Djinni",
@@ -42,6 +42,20 @@
    "new": 0
   }
  ],
- "count": 0,
- "vacancies": []
+ "count": 1,
+ "vacancies": [
+  {
+   "id": "habr:https://career.habr.com/vacancies/1000170936",
+   "source": "habr",
+   "title": "Требуется «Senior Backend Engineer (Go) | Identity & Access Management» (Ташкент, от 500 000 ₽)",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-30",
+   "url": "https://career.habr.com/vacancies/1000170936",
+   "summary": "Компания «Vital Partners» ищет хорошего специалиста на вакансию «Senior Backend Engineer (Go) | Identity & Access Management». Ташкент (Узбекистан). От 500 000 ₽. Полный рабочий день. Можно удалённо. Требуемые навыки: #lead, #Golang, #gRPC, #HTTP, #SAML."
+  }
+ ]
 }
