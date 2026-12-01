@@ -1,27 +1,27 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179606693011841c5fb180303b206008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796141750972e50c8384d71f4e12005\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796066930667fc8945857141a803001\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796141751766fc681f53066b7eba008\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
-   "found": 18,
-   "new": 1
+   "found": 17,
+   "new": 0
   },
   {
    "source": "Djinni",
    "ok": true,
-   "found": 14,
-   "new": 0
+   "found": 16,
+   "new": 3
   },
   {
    "source": "We Work Remotely",
@@ -42,20 +42,46 @@
    "new": 0
   }
  ],
- "count": 1,
+ "count": 3,
  "vacancies": [
   {
-   "id": "habr:https://career.habr.com/vacancies/1000170936",
-   "source": "habr",
-   "title": "Требуется «Senior Backend Engineer (Go) | Identity & Access Management» (Ташкент, от 500 000 ₽)",
+   "id": "djinni:https://djinni.co/jobs/860653-senior-backend-go-developer/",
+   "source": "djinni",
+   "title": "Senior Backend Go Developer",
    "company": "",
    "location": "",
    "format": "",
    "experience": "",
    "salary": "",
-   "published": "2026-11-30",
-   "url": "https://career.habr.com/vacancies/1000170936",
-   "summary": "Компания «Vital Partners» ищет хорошего специалиста на вакансию «Senior Backend Engineer (Go) | Identity & Access Management». Ташкент (Узбекистан). От 500 000 ₽. Полный рабочий день. Можно удалённо. Требуемые навыки: #lead, #Golang, #gRPC, #HTTP, #SAML."
+   "published": "2026-12-01",
+   "url": "https://djinni.co/jobs/860653-senior-backend-go-developer/",
+   "summary": "Schedule: Full-time, 160+ hours/month. Working window 09:00–20:00 GMT+3, Mon–Fri English: B2+ Duration: Long-term Project Overview Cloud cost optimization platform developed by an Israeli startup. The product analyzes AWS, Azure, and GCP usage, identifies inefficient resources, and calculates potential savings for enterprise clients. Team: 6 Go backend developers and 2 React frontend developers. Direct communication with R&D and Product. Responsibilities Develop new detectors for inefficient AWS, Azure, and GCP resources Implement cloud savings calculations Work with cloud provider APIs and bi"
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/860557-golang-igaming/",
+   "source": "djinni",
+   "title": "Golang( iGaming)",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-01",
+   "url": "https://djinni.co/jobs/860557-golang-igaming/",
+   "summary": "ZentixSoft is a young British-Ukrainian full-cycle IT company where we value People over processes. We are looking for Backend Architects—engineers who don’t just write code, but build the digital foundations of world-changing products. Format: Full-time, Outstaff Location: 100% Remote Duration: Long-term Start: ASAP What we expect from you Go Authority: 5–10 years of professional backend experience with a deep mastery of Golang for high-performance services. Cloud Architect: Practical experience with the AWS ecosystem (EC2, RDS, S3, Lambda). You know how to deploy and operate cloud-native app"
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/859680-back-end-engineer-wellbeing-product/",
+   "source": "djinni",
+   "title": "Back-End Engineer (Wellbeing product)",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-24",
+   "url": "https://djinni.co/jobs/859680-back-end-engineer-wellbeing-product/",
+   "summary": "Kiss My Apps — це незалежна компанія-платформа, що запускає та розвиває В2С-бізнеси за допомогою Product Engine — AI-інфраструктури, що обʼєднує аналітику, розробку, маркетинг та платежі. Сьогодні на базі платформи масштабуються 20+ B2C-бізнесів, якими користуються 130+ мільйонів користувачів у 150+ країнах світу. З кінця 2022 року Kiss My Apps зросла у понад 70 разів, об’єднавши понад 300 спеціалістів, які створюють цифрові продукти в нішах utilities, lifestyle, health & fitness і не тільки. Коротко про роль: Шукаємо Back-End Engineer , який розвиватиме backend продукту Chillio: від інтеграці"
   }
  ]
 }
