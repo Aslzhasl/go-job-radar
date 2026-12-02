@@ -1,15 +1,15 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796141750972e50c8384d71f4e12005\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796224263835dadde4f63d2749a5001\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796141751766fc681f53066b7eba008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796224264287041fb50b5fd72faa005\"}"
   },
   {
    "source": "Habr Career",
@@ -20,14 +20,14 @@
   {
    "source": "Djinni",
    "ok": true,
-   "found": 16,
-   "new": 3
+   "found": 17,
+   "new": 2
   },
   {
    "source": "We Work Remotely",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "source": "Remotive",
@@ -45,43 +45,43 @@
  "count": 3,
  "vacancies": [
   {
-   "id": "djinni:https://djinni.co/jobs/860653-senior-backend-go-developer/",
+   "id": "djinni:https://djinni.co/jobs/856266-senior-backend-developer-go-staff-engineer-ai/",
    "source": "djinni",
-   "title": "Senior Backend Go Developer",
+   "title": "Senior Backend Developer (Go) / Staff Engineer / AI Infrastructure / Agentic Systems",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-02",
+   "url": "https://djinni.co/jobs/856266-senior-backend-developer-go-staff-engineer-ai/",
+   "summary": "Senior Backend Developer (Go) / Staff Engineer / AI Infrastructure / Agentic Systems Work Format: Fully Remote Engagement: Freelance / Independent Contractor (B2B) Workload: Full-time (40 hours/week) Contract Duration: Initial 3 months, with the possibility of long-term extension Compensation: Competitive, based on experience and qualifications Start Date: ASAP About the Role We are looking for an experienced Senior Backend Engineer from Ukraine to contribute to the development of an advanced AI infrastructure platform. The project focuses on building scalable backend services that enable inte"
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/854707-backend-engineer-with-any-language-transition/",
+   "source": "djinni",
+   "title": "Backend Engineer (with any language, transitioning to Go)",
    "company": "",
    "location": "",
    "format": "",
    "experience": "",
    "salary": "",
    "published": "2026-12-01",
-   "url": "https://djinni.co/jobs/860653-senior-backend-go-developer/",
-   "summary": "Schedule: Full-time, 160+ hours/month. Working window 09:00–20:00 GMT+3, Mon–Fri English: B2+ Duration: Long-term Project Overview Cloud cost optimization platform developed by an Israeli startup. The product analyzes AWS, Azure, and GCP usage, identifies inefficient resources, and calculates potential savings for enterprise clients. Team: 6 Go backend developers and 2 React frontend developers. Direct communication with R&D and Product. Responsibilities Develop new detectors for inefficient AWS, Azure, and GCP resources Implement cloud savings calculations Work with cloud provider APIs and bi"
+   "url": "https://djinni.co/jobs/854707-backend-engineer-with-any-language-transition/",
+   "summary": "Our partner is an American company that has developed a specialized leave management system. Among the product’s clients are Google, IBM, Meta, Adobe, and other leading global corporations. We are looking for Backend Developer to join a team of highly skilled engineers, where the minimum development experience is 12 years. Main Responsibilities – Participate in the design, implementation, and maintenance of server-side code for web applications and services, ensuring it is efficient, scalable, and secure – Design and manage databases, including schema design and improvements, query optimizatio"
   },
   {
-   "id": "djinni:https://djinni.co/jobs/860557-golang-igaming/",
-   "source": "djinni",
-   "title": "Golang( iGaming)",
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine",
+   "source": "wwr",
+   "title": "GitLab: Backend Engineer (Go), Primitives: Workflow Engine",
    "company": "",
    "location": "",
    "format": "",
    "experience": "",
    "salary": "",
    "published": "2026-12-01",
-   "url": "https://djinni.co/jobs/860557-golang-igaming/",
-   "summary": "ZentixSoft is a young British-Ukrainian full-cycle IT company where we value People over processes. We are looking for Backend Architects—engineers who don’t just write code, but build the digital foundations of world-changing products. Format: Full-time, Outstaff Location: 100% Remote Duration: Long-term Start: ASAP What we expect from you Go Authority: 5–10 years of professional backend experience with a deep mastery of Golang for high-performance services. Cloud Architect: Practical experience with the AWS ecosystem (EC2, RDS, S3, Lambda). You know how to deploy and operate cloud-native app"
-  },
-  {
-   "id": "djinni:https://djinni.co/jobs/859680-back-end-engineer-wellbeing-product/",
-   "source": "djinni",
-   "title": "Back-End Engineer (Wellbeing product)",
-   "company": "",
-   "location": "",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-11-24",
-   "url": "https://djinni.co/jobs/859680-back-end-engineer-wellbeing-product/",
-   "summary": "Kiss My Apps — це незалежна компанія-платформа, що запускає та розвиває В2С-бізнеси за допомогою Product Engine — AI-інфраструктури, що обʼєднує аналітику, розробку, маркетинг та платежі. Сьогодні на базі платформи масштабуються 20+ B2C-бізнесів, якими користуються 130+ мільйонів користувачів у 150+ країнах світу. З кінця 2022 року Kiss My Apps зросла у понад 70 разів, об’єднавши понад 300 спеціалістів, які створюють цифрові продукти в нішах utilities, lifestyle, health & fitness і не тільки. Коротко про роль: Шукаємо Back-End Engineer , який розвиватиме backend продукту Chillio: від інтеграці"
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine",
+   "summary": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their da"
   }
  ]
 }

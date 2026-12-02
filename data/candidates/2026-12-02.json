@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-02",
+ "sources": [
+  {
+   "source": "hh.kz (Казахстан)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796224263835dadde4f63d2749a5001\"}"
+  },
+  {
+   "source": "hh (удалённо, любая страна)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796224264287041fb50b5fd72faa005\"}"
+  },
+  {
+   "source": "Habr Career",
+   "ok": true,
+   "found": 17,
+   "new": 0
+  },
+  {
+   "source": "Djinni",
+   "ok": true,
+   "found": 17,
+   "new": 2
+  },
+  {
+   "source": "We Work Remotely",
+   "ok": true,
+   "found": 1,
+   "new": 1
+  },
+  {
+   "source": "Remotive",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RemoteOK",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  }
+ ],
+ "count": 3,
+ "vacancies": [
+  {
+   "id": "djinni:https://djinni.co/jobs/856266-senior-backend-developer-go-staff-engineer-ai/",
+   "source": "djinni",
+   "title": "Senior Backend Developer (Go) / Staff Engineer / AI Infrastructure / Agentic Systems",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-02",
+   "url": "https://djinni.co/jobs/856266-senior-backend-developer-go-staff-engineer-ai/",
+   "summary": "Senior Backend Developer (Go) / Staff Engineer / AI Infrastructure / Agentic Systems Work Format: Fully Remote Engagement: Freelance / Independent Contractor (B2B) Workload: Full-time (40 hours/week) Contract Duration: Initial 3 months, with the possibility of long-term extension Compensation: Competitive, based on experience and qualifications Start Date: ASAP About the Role We are looking for an experienced Senior Backend Engineer from Ukraine to contribute to the development of an advanced AI infrastructure platform. The project focuses on building scalable backend services that enable inte"
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/854707-backend-engineer-with-any-language-transition/",
+   "source": "djinni",
+   "title": "Backend Engineer (with any language, transitioning to Go)",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-01",
+   "url": "https://djinni.co/jobs/854707-backend-engineer-with-any-language-transition/",
+   "summary": "Our partner is an American company that has developed a specialized leave management system. Among the product’s clients are Google, IBM, Meta, Adobe, and other leading global corporations. We are looking for Backend Developer to join a team of highly skilled engineers, where the minimum development experience is 12 years. Main Responsibilities – Participate in the design, implementation, and maintenance of server-side code for web applications and services, ensuring it is efficient, scalable, and secure – Design and manage databases, including schema design and improvements, query optimizatio"
+  },
+  {
+   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine",
+   "source": "wwr",
+   "title": "GitLab: Backend Engineer (Go), Primitives: Workflow Engine",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-01",
+   "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine",
+   "summary": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their da"
+  }
+ ]
+}
