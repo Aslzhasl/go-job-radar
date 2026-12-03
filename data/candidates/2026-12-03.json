@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-03",
+ "sources": [
+  {
+   "source": "hh.kz (Казахстан)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796326750925661fdb105a577fd5000\"}"
+  },
+  {
+   "source": "hh (удалённо, любая страна)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796326751479da96cc4bdab0408b002\"}"
+  },
+  {
+   "source": "Habr Career",
+   "ok": true,
+   "found": 15,
+   "new": 0
+  },
+  {
+   "source": "Djinni",
+   "ok": true,
+   "found": 18,
+   "new": 3
+  },
+  {
+   "source": "We Work Remotely",
+   "ok": true,
+   "found": 1,
+   "new": 0
+  },
+  {
+   "source": "Remotive",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RemoteOK",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  }
+ ],
+ "count": 3,
+ "vacancies": [
+  {
+   "id": "djinni:https://djinni.co/jobs/861013-senior-software-engineer-backend-crypto-infra/",
+   "source": "djinni",
+   "title": "Senior Software Engineer (Backend, Crypto Infrastructure)",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-03",
+   "url": "https://djinni.co/jobs/861013-senior-software-engineer-backend-crypto-infra/",
+   "summary": "We're hiring a Senior Software Engineer — fully remote, United Kingdom. A pre-seed crypto infrastructure startup building developer tools for on-chain data. $2.5M raised, 8 people, fully remote. Their API and indexing tools are used by wallets, analytics platforms and trading teams. You would be engineer number 5. What you bring 5+ years of backend engineering Strong in Go, Rust or TypeScript You have shipped and run production systems yourself Salary: $150K–$190K per year + equity."
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/848421-golang-developer/",
+   "source": "djinni",
+   "title": "Golang Developer",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-03",
+   "url": "https://djinni.co/jobs/848421-golang-developer/",
+   "summary": "Technical Skills -3+ years of commercial Golang development experience in production systems -Strong expertise in Kubernetes, Docker, and CI/CD pipelines -Proficiency with gRPC and Kafka for high-performance service communication and event streaming -Advanced database knowledge (PostgreSQL or Google Spanner) including schema design, indexing, and query optimization -Experience with profiling and benchmarking Go applications (pprof or similar) -Ability to design and implement complex automated processes such as cron jobs with dependencies, retries, and monitoring -Skilled in writing clear API d"
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/860945-senior-go-developer-cybersecurity-project/",
+   "source": "djinni",
+   "title": "Senior Go Developer (Cybersecurity project)",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-03",
+   "url": "https://djinni.co/jobs/860945-senior-go-developer-cybersecurity-project/",
+   "summary": "Are you passionate about solving complex backend challenges and improving large-scale distributed systems? We are looking for a Senior Golang Engineer to join a cybersecurity project focused on protecting applications from automated attacks and malicious traffic. You will become part of a highly autonomous engineering team responsible for evolving a large backend ecosystem, modernizing legacy components, and driving architectural improvements. We at Sigma Software create opportunities for engineers to influence technical decisions, work with modern technologies, and contribute to products used"
+  }
+ ]
+}
