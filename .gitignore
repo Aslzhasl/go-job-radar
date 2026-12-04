@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+cv_jury/out/
+cv_jury/case/
