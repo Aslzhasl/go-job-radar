@@ -90,7 +90,7 @@ def rss(url, tag, need_go_filter=True):
     out = []
     for it in root.iter("item"):
         title = clean(it.findtext("title"), 200)
-        link = (it.findtext("link") or "").strip()
+        link = (it.findtext("link") or "").strip().split("?utm_")[0]
         desc = clean(it.findtext("description"))
         if need_go_filter and not is_go_role(title, desc):
             continue
