@@ -1,15 +1,15 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796485564866cec28a20b874b05d005\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17965160616964ec286095c0299fc006\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796485565320c8bdf2fb29660a3a003\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17965160622910c64344c351ca260000\"}"
   },
   {
    "source": "Habr Career",
@@ -27,7 +27,7 @@
    "source": "We Work Remotely",
    "ok": true,
    "found": 1,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Remotive",
@@ -42,20 +42,6 @@
    "new": 0
   }
  ],
- "count": 1,
- "vacancies": [
-  {
-   "id": "wwr:https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "source": "wwr",
-   "title": "GitLab: Backend Engineer (Go), Primitives: Workflow Engine",
-   "company": "",
-   "location": "",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-01",
-   "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-go-primitives-workflow-engine?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-   "summary": "Headquarters: Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their da"
-  }
- ]
+ "count": 0,
+ "vacancies": []
 }
