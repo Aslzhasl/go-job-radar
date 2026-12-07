@@ -4,18 +4,18 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796619083290f926afb55eea8cac008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17966323120523f26fa6f65802e22008\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17966190837744c20fe3348b00593005\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796632312927e57509995915c0a5002\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
-   "found": 15,
-   "new": 0
+   "found": 16,
+   "new": 1
   },
   {
    "source": "Djinni",
@@ -45,10 +45,10 @@
    "source": "GitHub Careers",
    "ok": true,
    "found": 48,
-   "new": 48
+   "new": 0
   }
  ],
- "count": 48,
+ "count": 49,
  "vacancies": [
   {
    "id": "github:8889",
@@ -673,6 +673,19 @@
    "published": "2026-06-17",
    "url": "https://githubinc.jibeapply.com/jobs/5480?lang=en-us",
    "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview GitHub is seeking a Principal Software Engineer to shape the future of Identity across its platform. Identity is a critical foundation for GitHub’s agentic AI ecosystem, enabling secure interactions bet"
+  },
+  {
+   "id": "habr:https://career.habr.com/vacancies/1000171035",
+   "source": "habr",
+   "title": "Требуется «Golang developer (Внутренний контроль)»",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-07",
+   "url": "https://career.habr.com/vacancies/1000171035",
+   "summary": "Компания «RWB» ищет хорошего специалиста на вакансию «Golang developer (Внутренний контроль)». Полный рабочий день. Можно удалённо. Требуемые навыки: #middle, #Golang, #PostgreSQL, #ApacheKafka, #ClickHouse."
   }
  ]
 }
