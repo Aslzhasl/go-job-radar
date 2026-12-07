@@ -133,6 +133,39 @@ def remoteok():
     return out
 
 
+def github_careers():
+    """GitHub's own careers site (Jibe platform). Search is by keyword "golang"."""
+    base = "https://www.github.careers"
+    out = []
+    for page in range(1, 4):
+        raw = get(f"{base}/api/jobs?" + urllib.parse.urlencode(
+            {"keywords": "golang", "page": page, "limit": 100, "sortBy": "posted_date", "descending": "true"}))
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            raise RuntimeError(f"not JSON: {raw[:200]!r}") from None
+        jobs = data.get("jobs", [])
+        for j in jobs:
+            d = j.get("data", j)
+            title = d.get("title", "")
+            body = d.get("description", "") or ""
+            if not is_go_role(title, body + " golang"):
+                continue
+            rid = d.get("req_id") or d.get("slug") or ""
+            locs = d.get("full_location") or d.get("location_name") or ", ".join(
+                x for x in (d.get("city"), d.get("country")) if x)
+            url = ((d.get("meta_data") or {}).get("canonical_url")
+                   or f"{base}/careers-home/jobs/{rid}?lang=en-us")
+            out.append({"id": f"github:{rid}", "source": "github-careers", "title": title,
+                        "company": "GitHub", "location": locs,
+                        "format": "remote" if "remote" in (locs + title).lower() else "",
+                        "experience": "", "salary": "", "published": (d.get("posted_date") or "")[:10],
+                        "url": url, "summary": clean(body)})
+        if len(jobs) < 100:
+            break
+    return out
+
+
 SOURCES = [
     ("hh.kz (Казахстан)", lambda: hh({"area": 40}, "hh.kz")),
     ("hh (удалённо, любая страна)", lambda: hh({"work_format": "REMOTE"}, "hh-remote")),
@@ -141,6 +174,7 @@ SOURCES = [
     ("We Work Remotely", lambda: rss("https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss", "wwr")),
     ("Remotive", remotive),
     ("RemoteOK", remoteok),
+    ("GitHub Careers", github_careers),
 ]
 
 
