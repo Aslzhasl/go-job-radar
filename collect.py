@@ -190,12 +190,12 @@ def ms_date(v):
         return str(v or "")[:10]
 
 
-def lever(slug, company, eu=True):
+def lever(slug, company, eu=True, any_backend=True):
     host = "api.eu.lever.co" if eu else "api.lever.co"
     out = []
     for j in json.loads(get(f"https://{host}/v0/postings/{slug}?mode=json")):
         cat = j.get("categories") or {}
-        if is_wanted(j.get("text", ""), j.get("descriptionPlain", ""), True):
+        if is_wanted(j.get("text", ""), j.get("descriptionPlain", ""), any_backend):
             out.append(item("lever-" + slug, j.get("id"), j.get("text", ""), company,
                             f"{cat.get('location', '')} {j.get('workplaceType', '')}", j.get("hostedUrl", ""),
                             ms_date(j.get("createdAt")), j.get("descriptionPlain", "")))
@@ -294,7 +294,7 @@ SOURCES = [
     ("Gcore (сайт)", lambda: smartrecruiters("Gcore", "Gcore")),
     ("JustMarkets (сайт)", lambda: greenhouse("justmarkets", "JustMarkets")),
     ("RubyLabs (сайт)", lambda: ashby("ruby-labs", "RubyLabs")),
-    ("Woven by Toyota (сайт)", lambda: lever("woven-by-toyota", "Woven by Toyota", eu=False)),
+    ("Woven by Toyota (сайт)", lambda: lever("woven-by-toyota", "Woven by Toyota", eu=False, any_backend=False)),
     ("Canonical (сайт)", lambda: greenhouse("canonical", "Canonical", any_backend=False)),
 ]
 
