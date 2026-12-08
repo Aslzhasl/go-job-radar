@@ -166,6 +166,118 @@ def github_careers():
     return out
 
 
+# ---------- target companies (career-site APIs) and remote boards with location data ----------
+
+BACKEND_TITLE = re.compile(r"backend|back-end|software engineer|platform engineer|golang|\bgo\b|developer|разработчик", re.I)
+
+
+def is_wanted(title, body, any_backend):
+    if is_go_role(title, body):
+        return True
+    return any_backend and not EXCLUDE_RE.search(title) and bool(BACKEND_TITLE.search(title))
+
+
+def item(tag, rid, title, company, location, url, published="", body="", fmt=""):
+    return {"id": f"{tag}:{rid}", "source": tag, "title": clean(title, 200), "company": company,
+            "location": clean(location, 200), "format": fmt, "experience": "", "salary": "",
+            "published": str(published or "")[:10], "url": url, "summary": clean(body)}
+
+
+def ms_date(v):
+    try:
+        return dt.datetime.utcfromtimestamp(int(v) / (1000 if int(v) > 10**11 else 1)).date().isoformat()
+    except (TypeError, ValueError):
+        return str(v or "")[:10]
+
+
+def lever(slug, company, eu=True):
+    host = "api.eu.lever.co" if eu else "api.lever.co"
+    out = []
+    for j in json.loads(get(f"https://{host}/v0/postings/{slug}?mode=json")):
+        cat = j.get("categories") or {}
+        if is_wanted(j.get("text", ""), j.get("descriptionPlain", ""), True):
+            out.append(item("lever-" + slug, j.get("id"), j.get("text", ""), company,
+                            f"{cat.get('location', '')} {j.get('workplaceType', '')}", j.get("hostedUrl", ""),
+                            ms_date(j.get("createdAt")), j.get("descriptionPlain", "")))
+    return out
+
+
+def greenhouse(slug, company):
+    out = []
+    data = json.loads(get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true"))
+    for j in data.get("jobs", []):
+        body = html.unescape(j.get("content", ""))
+        if is_wanted(j.get("title", ""), body, True):
+            out.append(item("gh-" + slug, j.get("id"), j.get("title", ""), company,
+                            (j.get("location") or {}).get("name", ""), j.get("absolute_url", ""),
+                            j.get("updated_at", ""), body))
+    return out
+
+
+def ashby(slug, company):
+    out = []
+    data = json.loads(get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}"))
+    for j in data.get("jobs", []):
+        body = j.get("descriptionPlain", "")
+        if is_wanted(j.get("title", ""), body, True):
+            loc = j.get("location", "") + (" (remote)" if j.get("isRemote") else "")
+            out.append(item("ashby-" + slug, j.get("id"), j.get("title", ""), company, loc,
+                            j.get("jobUrl", ""), j.get("publishedAt", ""), body))
+    return out
+
+
+def smartrecruiters(slug, company):
+    out = []
+    data = json.loads(get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100"))
+    for j in data.get("content", []):
+        loc = j.get("location") or {}
+        where = ", ".join(x for x in (loc.get("city"), loc.get("country")) if x) + (" (remote)" if loc.get("remote") else "")
+        if is_wanted(j.get("name", ""), "", True):
+            out.append(item("sr-" + slug, j.get("id"), j.get("name", ""), company, where,
+                            f"https://jobs.smartrecruiters.com/{slug}/{j.get('id')}", j.get("releasedDate", "")))
+    return out
+
+
+def pinpoint(slug, company):
+    out = []
+    data = json.loads(get(f"https://{slug}.pinpointhq.com/postings.json"))
+    for j in data.get("data", data if isinstance(data, list) else []):
+        loc = j.get("location") or {}
+        where = loc.get("name", "") if isinstance(loc, dict) else str(loc)
+        body = clean(j.get("description", ""))
+        if is_wanted(j.get("title", ""), body, True):
+            out.append(item("pinpoint-" + slug, j.get("id"), j.get("title", ""), company,
+                            f"{where} {j.get('workplace_type_text') or j.get('workplace_type') or ''}",
+                            j.get("url", ""), j.get("published_at", ""), body))
+    return out
+
+
+def himalayas():
+    out = []
+    data = json.loads(get("https://himalayas.app/jobs/api/search?q=golang&sort=recent"))
+    for j in data.get("jobs", []):
+        body = j.get("description", "") or j.get("excerpt", "")
+        if not is_go_role(j.get("title", ""), body + " golang"):
+            continue
+        locs = ", ".join(j.get("locationRestrictions") or []) or "Worldwide"
+        out.append(item("himalayas", j.get("guid") or j.get("applicationLink"), j.get("title", ""),
+                        j.get("companyName", ""), locs, j.get("applicationLink") or j.get("guid", ""),
+                        ms_date(j.get("pubDate")), body, "remote"))
+    return out
+
+
+def jobicy():
+    out = []
+    data = json.loads(get("https://jobicy.com/api/v2/remote-jobs?count=50&tag=golang"))
+    for j in data.get("jobs", []):
+        body = j.get("jobDescription", "") or j.get("jobExcerpt", "")
+        if not is_go_role(j.get("jobTitle", ""), body + " golang"):
+            continue
+        out.append(item("jobicy", j.get("id"), j.get("jobTitle", ""), j.get("companyName", ""),
+                        j.get("jobGeo", ""), j.get("url", ""), j.get("pubDate", ""), body, "remote"))
+    return out
+
+
 SOURCES = [
     ("hh.kz (Казахстан)", lambda: hh({"area": 40}, "hh.kz")),
     ("hh (удалённо, любая страна)", lambda: hh({"work_format": "REMOTE"}, "hh-remote")),
@@ -175,6 +287,13 @@ SOURCES = [
     ("Remotive", remotive),
     ("RemoteOK", remoteok),
     ("GitHub Careers", github_careers),
+    ("Himalayas", himalayas),
+    ("Jobicy", jobicy),
+    ("Tabby (сайт)", lambda: pinpoint("tabby", "Tabby")),
+    ("XM (сайт)", lambda: lever("xm", "XM")),
+    ("Gcore (сайт)", lambda: smartrecruiters("Gcore", "Gcore")),
+    ("JustMarkets (сайт)", lambda: greenhouse("justmarkets", "JustMarkets")),
+    ("RubyLabs (сайт)", lambda: ashby("ruby-labs", "RubyLabs")),
 ]
 
 
