@@ -202,12 +202,12 @@ def lever(slug, company, eu=True):
     return out
 
 
-def greenhouse(slug, company):
+def greenhouse(slug, company, any_backend=True):
     out = []
     data = json.loads(get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true"))
     for j in data.get("jobs", []):
         body = html.unescape(j.get("content", ""))
-        if is_wanted(j.get("title", ""), body, True):
+        if is_wanted(j.get("title", ""), body, any_backend):
             out.append(item("gh-" + slug, j.get("id"), j.get("title", ""), company,
                             (j.get("location") or {}).get("name", ""), j.get("absolute_url", ""),
                             j.get("updated_at", ""), body))
@@ -294,6 +294,7 @@ SOURCES = [
     ("Gcore (сайт)", lambda: smartrecruiters("Gcore", "Gcore")),
     ("JustMarkets (сайт)", lambda: greenhouse("justmarkets", "JustMarkets")),
     ("RubyLabs (сайт)", lambda: ashby("ruby-labs", "RubyLabs")),
+    ("Canonical (сайт)", lambda: greenhouse("canonical", "Canonical", any_backend=False)),
 ]
 
 
