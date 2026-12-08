@@ -294,6 +294,7 @@ SOURCES = [
     ("Gcore (сайт)", lambda: smartrecruiters("Gcore", "Gcore")),
     ("JustMarkets (сайт)", lambda: greenhouse("justmarkets", "JustMarkets")),
     ("RubyLabs (сайт)", lambda: ashby("ruby-labs", "RubyLabs")),
+    ("Woven by Toyota (сайт)", lambda: lever("woven-by-toyota", "Woven by Toyota", eu=False)),
     ("Canonical (сайт)", lambda: greenhouse("canonical", "Canonical", any_backend=False)),
 ]
 
