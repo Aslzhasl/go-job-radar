@@ -180,7 +180,7 @@ def is_wanted(title, body, any_backend):
 def item(tag, rid, title, company, location, url, published="", body="", fmt=""):
     return {"id": f"{tag}:{rid}", "source": tag, "title": clean(title, 200), "company": company,
             "location": clean(location, 200), "format": fmt, "experience": "", "salary": "",
-            "published": str(published or "")[:10], "url": url, "summary": clean(body)}
+            "published": str(published or "")[:10], "url": (url or "").split("?utm_")[0], "summary": clean(body)}
 
 
 def ms_date(v):
