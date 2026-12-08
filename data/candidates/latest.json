@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796720886199fe915e8ea6a7d6b1006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179675555759955456bb1bd64ad50000\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17967208865094fd293a94ea9c237001\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796755558571481c4e42e90e537f000\"}"
   },
   {
    "source": "Habr Career",
@@ -21,12 +21,13 @@
    "source": "Djinni",
    "ok": true,
    "found": 17,
-   "new": 0
+   "new": 1
   },
   {
    "source": "We Work Remotely",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "found": 1,
+   "new": 0
   },
   {
    "source": "Remotive",
@@ -67,8 +68,8 @@
   {
    "source": "XM (сайт)",
    "ok": true,
-   "found": 4,
-   "new": 0
+   "found": 5,
+   "new": 1
   },
   {
    "source": "Gcore (сайт)",
@@ -91,8 +92,8 @@
   {
    "source": "Woven by Toyota (сайт)",
    "ok": true,
-   "found": 25,
-   "new": 25
+   "found": 0,
+   "new": 0
   },
   {
    "source": "Canonical (сайт)",
@@ -101,7 +102,7 @@
    "new": 0
   }
  ],
- "count": 102,
+ "count": 104,
  "vacancies": [
   {
    "id": "himalayas:https://himalayas.app/companies/bluelight-consulting/jobs/golang-react-fullstack-developer-latin-america-remote-5234098295",
@@ -1428,6 +1429,32 @@
    "published": "2026-09-14",
    "url": "https://jobs.lever.co/woven-by-toyota/0ba88f77-7bae-4ced-9ee2-6a41278a244a",
    "summary": "ウーブン・バイ・トヨタについて ウーブン・バイ・トヨタは、トヨタの100年に一度のモビリティ・カンパニーへの変革に寄与していきます。「自分以外の誰かのために」発明を続けたという歴史からインスピレーションを受けた私たちのミッションーそれは、モビリティの定義を拡げ、そしてモビリティが社会に貢献する方法を拡張し、人を想うイノベーションで、モビリティの常識に挑み続けることです。 私たちは4つの柱を中心に活動しています：自動運転技術、SDV（ソフトウェア定義車両）のための車両ソフトウェア生産プラットフォームであるArene、モビリティのテストコースであるWoven City、そして協業基盤を支えるデジタル・インフラストラクチャのCloud & AIです。また、ビジネスに不可欠な機能がこれらのチームの実装を下支えし、一丸となって「事故ゼロ社会」と「幸せの量産」の実現に向けて取り組んでいます。 ========================================================================="
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/861564-junior-go-developer/",
+   "source": "djinni",
+   "title": "Junior Go Developer",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-08",
+   "url": "https://djinni.co/jobs/861564-junior-go-developer/",
+   "summary": "We’re looking for a motivated Junior Go Developer to join our growing team. You’ll work with experienced engineers on backend services, learn best practices and grow your skills in a supportive environment. Responsibilities: • Develop and maintain backend services in Go • Build and support REST APIs • Work with relational databases • Fix bugs and improve existing functionality • Work with the team on technical solutions and task estimates Requirements: • Basic knowledge of Go • Understanding of HTTP and REST API principles • Basic SQL knowledge (PostgreSQL or another relational database) • Exp"
+  },
+  {
+   "id": "lever-xm:709e495a-bd1c-4ff8-b7b5-1fe4b41374b0",
+   "source": "lever-xm",
+   "title": "Senior Angular Developers",
+   "company": "XM",
+   "location": "Limassol hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2024-07-25",
+   "url": "https://jobs.eu.lever.co/xm/709e495a-bd1c-4ff8-b7b5-1fe4b41374b0",
+   "summary": "The Role: We are looking for a Senior Angular Developer to join our fast-growing team of experienced, highly skilled professionals. In this role, you’ll take ownership of delivering robust, high-performance code for both existing and new Angular-based client-facing applications. Beyond coding, you’ll actively contribute to architectural decisions, mentor other developers, and help shape best practices within the team. This is an opportunity to work on technically challenging projects, push Angular to its limits, and continuously evolve your career while collaborating with a team that values cl"
   }
  ]
 }
