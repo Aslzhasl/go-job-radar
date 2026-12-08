@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796712027554f11c1ed418a2257b001\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796720886199fe915e8ea6a7d6b1006\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179671202802713870bd6ec4774ad000\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17967208865094fd293a94ea9c237001\"}"
   },
   {
    "source": "Habr Career",
@@ -25,9 +25,8 @@
   },
   {
    "source": "We Work Remotely",
-   "ok": true,
-   "found": 1,
-   "new": 0
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Remotive",
@@ -57,7 +56,7 @@
    "source": "Jobicy",
    "ok": true,
    "found": 19,
-   "new": 4
+   "new": 0
   },
   {
    "source": "Tabby (сайт)",
@@ -90,13 +89,19 @@
    "new": 0
   },
   {
+   "source": "Woven by Toyota (сайт)",
+   "ok": true,
+   "found": 25,
+   "new": 25
+  },
+  {
    "source": "Canonical (сайт)",
    "ok": true,
    "found": 31,
-   "new": 31
+   "new": 0
   }
  ],
- "count": 77,
+ "count": 102,
  "vacancies": [
   {
    "id": "himalayas:https://himalayas.app/companies/bluelight-consulting/jobs/golang-react-fullstack-developer-latin-america-remote-5234098295",
@@ -1098,6 +1103,331 @@
    "published": "2026-08-05",
    "url": "https://job-boards.greenhouse.io/canonical/jobs/6707824",
    "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting location"
+  },
+  {
+   "id": "lever-woven-by-toyota:f2f87d9d-d94d-42fe-90ae-4f39047508f7",
+   "source": "lever-woven-by-toyota",
+   "title": "AI Platform Engineer (MLOps/LLMOps)",
+   "company": "Woven by Toyota",
+   "location": "Tokyo hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-10-19",
+   "url": "https://jobs.lever.co/woven-by-toyota/f2f87d9d-d94d-42fe-90ae-4f39047508f7",
+   "summary": "About Woven by Toyota Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-"
+  },
+  {
+   "id": "lever-woven-by-toyota:d584f5a4-a639-4987-a609-04d9037ece60",
+   "source": "lever-woven-by-toyota",
+   "title": "Backend Software Engineer, Robot Platform Software",
+   "company": "Woven by Toyota",
+   "location": "Tokyo hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-06-15",
+   "url": "https://jobs.lever.co/woven-by-toyota/d584f5a4-a639-4987-a609-04d9037ece60",
+   "summary": "About Woven by Toyota Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-"
+  },
+  {
+   "id": "lever-woven-by-toyota:48d0a1ef-8167-4083-b178-f26ec1c0e6b8",
+   "source": "lever-woven-by-toyota",
+   "title": "Embedded Software Engineer, ADAS HMI",
+   "company": "Woven by Toyota",
+   "location": "Tokyo hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-08-21",
+   "url": "https://jobs.lever.co/woven-by-toyota/48d0a1ef-8167-4083-b178-f26ec1c0e6b8",
+   "summary": "About Woven by Toyota Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-"
+  },
+  {
+   "id": "lever-woven-by-toyota:b4e674b1-ba16-4aff-b6c8-3f441f6e9b66",
+   "source": "lever-woven-by-toyota",
+   "title": "Embedded Software Engineer, Arene Professional Services",
+   "company": "Woven by Toyota",
+   "location": "Tokyo hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-04-10",
+   "url": "https://jobs.lever.co/woven-by-toyota/b4e674b1-ba16-4aff-b6c8-3f441f6e9b66",
+   "summary": "About Woven by Toyota Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-"
+  },
+  {
+   "id": "lever-woven-by-toyota:0742d839-d0c5-4d77-b42c-bd1aa4c0c051",
+   "source": "lever-woven-by-toyota",
+   "title": "Embedded Software Engineer, Vehicle Software Platform",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-02",
+   "url": "https://jobs.lever.co/woven-by-toyota/0742d839-d0c5-4d77-b42c-bd1aa4c0c051",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:beb88d3e-3f05-4e2d-9718-2a7520cce9a0",
+   "source": "lever-woven-by-toyota",
+   "title": "Integration Software Engineer II, Arene Applied Engineering",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-23",
+   "url": "https://jobs.lever.co/woven-by-toyota/beb88d3e-3f05-4e2d-9718-2a7520cce9a0",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:91b6634f-8266-4861-b6ca-573028b0f4a4",
+   "source": "lever-woven-by-toyota",
+   "title": "ML Platform Engineer, AD/ADAS",
+   "company": "Woven by Toyota",
+   "location": "Tokyo hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-10-27",
+   "url": "https://jobs.lever.co/woven-by-toyota/91b6634f-8266-4861-b6ca-573028b0f4a4",
+   "summary": "About Woven by Toyota Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-"
+  },
+  {
+   "id": "lever-woven-by-toyota:f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f",
+   "source": "lever-woven-by-toyota",
+   "title": "Senior Fullstack Software Engineer - Data Analytics",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-04",
+   "url": "https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:80a4941c-3905-4ee8-b706-6ff9fef739e5",
+   "source": "lever-woven-by-toyota",
+   "title": "Senior Integration Software Engineer, Arene Applied Engineering",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-09",
+   "url": "https://jobs.lever.co/woven-by-toyota/80a4941c-3905-4ee8-b706-6ff9fef739e5",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:9b36ecb7-77d4-4efc-a3f4-156665a26fc1",
+   "source": "lever-woven-by-toyota",
+   "title": "Senior Product Manager, Developer & AI Platforms",
+   "company": "Woven by Toyota",
+   "location": "Tokyo hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-09-14",
+   "url": "https://jobs.lever.co/woven-by-toyota/9b36ecb7-77d4-4efc-a3f4-156665a26fc1",
+   "summary": "About Woven by Toyota Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-"
+  },
+  {
+   "id": "lever-woven-by-toyota:df585eca-3aa0-4fdd-b70d-e232f0567a58",
+   "source": "lever-woven-by-toyota",
+   "title": "Senior Software Engineer - Data Acquisition",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-10-09",
+   "url": "https://jobs.lever.co/woven-by-toyota/df585eca-3aa0-4fdd-b70d-e232f0567a58",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:f01f446a-d465-42e8-b495-084a57f91806",
+   "source": "lever-woven-by-toyota",
+   "title": "Senior Software Engineer - Platform and Reliability",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-04",
+   "url": "https://jobs.lever.co/woven-by-toyota/f01f446a-d465-42e8-b495-084a57f91806",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:dc8f88dd-4c62-4456-99d7-2c3c4a12e97b",
+   "source": "lever-woven-by-toyota",
+   "title": "Senior Software Engineer, Behavior Actuation",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-09",
+   "url": "https://jobs.lever.co/woven-by-toyota/dc8f88dd-4c62-4456-99d7-2c3c4a12e97b",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:11dea30a-0ace-4a1c-821f-24407da165f5",
+   "source": "lever-woven-by-toyota",
+   "title": "Senior Software Engineer, Embedded Systems",
+   "company": "Woven by Toyota",
+   "location": "London hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-08-10",
+   "url": "https://jobs.lever.co/woven-by-toyota/11dea30a-0ace-4a1c-821f-24407da165f5",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:5c46ddc8-a963-47f9-9138-c74c54d2414a",
+   "source": "lever-woven-by-toyota",
+   "title": "Software Engineer - Data Acquisition",
+   "company": "Woven by Toyota",
+   "location": "Tokyo hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-10-09",
+   "url": "https://jobs.lever.co/woven-by-toyota/5c46ddc8-a963-47f9-9138-c74c54d2414a",
+   "summary": "About Woven by Toyota Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-"
+  },
+  {
+   "id": "lever-woven-by-toyota:43133a01-733c-40b9-88c7-2f0454f62465",
+   "source": "lever-woven-by-toyota",
+   "title": "Software Engineer - Data Infrastructure",
+   "company": "Woven by Toyota",
+   "location": "London hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-10-16",
+   "url": "https://jobs.lever.co/woven-by-toyota/43133a01-733c-40b9-88c7-2f0454f62465",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:67fbf85b-6c59-4a29-ad1d-335658aaa5ae",
+   "source": "lever-woven-by-toyota",
+   "title": "Software Engineer II, Arene Applied Engineering",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-06",
+   "url": "https://jobs.lever.co/woven-by-toyota/67fbf85b-6c59-4a29-ad1d-335658aaa5ae",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:e82d4044-1f76-42f3-bc45-004b9a512d78",
+   "source": "lever-woven-by-toyota",
+   "title": "Software Engineer II, Data Labeling",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-09-16",
+   "url": "https://jobs.lever.co/woven-by-toyota/e82d4044-1f76-42f3-bc45-004b9a512d78",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:4eb39629-4378-4f23-af6a-09c52d3a96c8",
+   "source": "lever-woven-by-toyota",
+   "title": "Software Engineer II, Safety & Quality Tooling",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-10-02",
+   "url": "https://jobs.lever.co/woven-by-toyota/4eb39629-4378-4f23-af6a-09c52d3a96c8",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:10029111-229b-442d-973c-7cc762d2ff7b",
+   "source": "lever-woven-by-toyota",
+   "title": "Software Engineer, Automated Driving Vehicle Platform",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-30",
+   "url": "https://jobs.lever.co/woven-by-toyota/10029111-229b-442d-973c-7cc762d2ff7b",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:4e4a9515-5470-4219-9ae5-45a79ba92b49",
+   "source": "lever-woven-by-toyota",
+   "title": "Software Engineer, Automated Driving Vehicle Platform",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-20",
+   "url": "https://jobs.lever.co/woven-by-toyota/4e4a9515-5470-4219-9ae5-45a79ba92b49",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:fec39a7a-dd62-48f7-9f12-00ee8d9c5dff",
+   "source": "lever-woven-by-toyota",
+   "title": "Software Engineer, Teammate Driving",
+   "company": "Woven by Toyota",
+   "location": "Tokyo hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-08-06",
+   "url": "https://jobs.lever.co/woven-by-toyota/fec39a7a-dd62-48f7-9f12-00ee8d9c5dff",
+   "summary": "About Woven by Toyota Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-"
+  },
+  {
+   "id": "lever-woven-by-toyota:e89b2d87-c2df-4704-b27d-dad75add9acf",
+   "source": "lever-woven-by-toyota",
+   "title": "Staff ML Platform Engineer, AD/ADAS",
+   "company": "Woven by Toyota",
+   "location": "Tokyo hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-07-08",
+   "url": "https://jobs.lever.co/woven-by-toyota/e89b2d87-c2df-4704-b27d-dad75add9acf",
+   "summary": "About Woven by Toyota Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-"
+  },
+  {
+   "id": "lever-woven-by-toyota:57330e8d-5053-4901-95a2-432f68f9bb56",
+   "source": "lever-woven-by-toyota",
+   "title": "Verification & Validation Software Engineer, Arene Applied Engineering",
+   "company": "Woven by Toyota",
+   "location": "Ann Arbor, MI hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-06",
+   "url": "https://jobs.lever.co/woven-by-toyota/57330e8d-5053-4901-95a2-432f68f9bb56",
+   "summary": "Woven by Toyota is enabling Toyota’s once-in-a-century transformation into a mobility company. Inspired by a legacy of innovating for the benefit of others, our mission is to challenge the current state of mobility through human-centric innovation — expanding what “mobility” means and how it serves society. Our work centers on four pillars: Automated driving technologies; Arene, our software development platform for software-defined vehicles; Woven City, a test course for mobility; and Cloud & AI, the digital infrastructure powering our collaborative foundation. Business-critical functions emp"
+  },
+  {
+   "id": "lever-woven-by-toyota:0ba88f77-7bae-4ced-9ee2-6a41278a244a",
+   "source": "lever-woven-by-toyota",
+   "title": "シニアプロダクトマネージャー・Developer & AI Platforms",
+   "company": "Woven by Toyota",
+   "location": "東京都中央区 hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-09-14",
+   "url": "https://jobs.lever.co/woven-by-toyota/0ba88f77-7bae-4ced-9ee2-6a41278a244a",
+   "summary": "ウーブン・バイ・トヨタについて ウーブン・バイ・トヨタは、トヨタの100年に一度のモビリティ・カンパニーへの変革に寄与していきます。「自分以外の誰かのために」発明を続けたという歴史からインスピレーションを受けた私たちのミッションーそれは、モビリティの定義を拡げ、そしてモビリティが社会に貢献する方法を拡張し、人を想うイノベーションで、モビリティの常識に挑み続けることです。 私たちは4つの柱を中心に活動しています：自動運転技術、SDV（ソフトウェア定義車両）のための車両ソフトウェア生産プラットフォームであるArene、モビリティのテストコースであるWoven City、そして協業基盤を支えるデジタル・インフラストラクチャのCloud & AIです。また、ビジネスに不可欠な機能がこれらのチームの実装を下支えし、一丸となって「事故ゼロ社会」と「幸せの量産」の実現に向けて取り組んでいます。 ========================================================================="
   }
  ]
 }
