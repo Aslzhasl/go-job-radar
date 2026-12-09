@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796788391437925dfc878ceb1a1f002\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796816449186c5ce516942da5e18002\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17967883919932b5882f8549579a9006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1796816450001c8657990f570c55b003\"}"
   },
   {
    "source": "Habr Career",
@@ -20,8 +20,8 @@
   {
    "source": "Djinni",
    "ok": true,
-   "found": 17,
-   "new": 0
+   "found": 18,
+   "new": 1
   },
   {
    "source": "We Work Remotely",
@@ -51,13 +51,13 @@
    "source": "Himalayas",
    "ok": true,
    "found": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 18,
-   "new": 1
+   "found": 17,
+   "new": 0
   },
   {
    "source": "Tabby (сайт)",
@@ -102,7 +102,7 @@
    "new": 0
   }
  ],
- "count": 1,
+ "count": 3,
  "vacancies": [
   {
    "id": "jobicy:168118",
@@ -116,6 +116,32 @@
    "published": "2026-12-08",
    "url": "https://jobicy.com/jobs/168118-senior-backend-software-engineer-uk",
    "summary": "Join Pigment : The AI Platform Redefining Business Planning Pigment is the AI powered business planning and performance management platform built for agility and scale. We connect people, data, and processes in one intuitive, feature-rich solution, empowering every team—from Finance to HR—to build, adapt, and align strategic plans in real time. Founded in 2019, Pigment is one of the fastest growing SaaS companies globally. Industry leaders like Unilever, Snowflake, Siemens, and DPD use Pigment daily to make more informed decisions and confidently navigate any scenario. With a team of 500+ acro"
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/861744-junior-go-developer/",
+   "source": "djinni",
+   "title": "Junior Go Developer",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-09",
+   "url": "https://djinni.co/jobs/861744-junior-go-developer/",
+   "summary": "We’re looking for a motivated Junior Go Developer to join our growing team. You’ll work with experienced engineers on backend services, learn best practices and grow your skills in a supportive environment. Responsibilities: • Develop and maintain backend services in Go • Build and support REST APIs • Work with relational databases • Fix bugs and improve existing functionality • Work with the team on technical solutions and task estimates Requirements: • Basic knowledge of Go • Understanding of HTTP and REST API principles • Basic SQL knowledge (PostgreSQL or another relational database) • Exp"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/bluelight-consulting/jobs/golang-developer-remote-latin-america-6680732643",
+   "source": "himalayas",
+   "title": "Golang Developer - Remote, Latin America",
+   "company": "Bluelight Consulting",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Canada, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Curaç",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-30",
+   "url": "https://himalayas.app/companies/bluelight-consulting/jobs/golang-developer-remote-latin-america-6680732643",
+   "summary": "Bluelight is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satisfaction. Our mission is not only to create cutting-edge applications but also to foster a collaborative and enriching work environment where each team member can grow and thrive. With a presence across the United States and Central/South America, Bluelight is in an exciting phase of expansion, continually seeking exceptional tale"
   }
  ]
 }
