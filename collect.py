@@ -61,10 +61,10 @@ def is_go_role(title, body=""):
 
 ROLE_TITLE_RE = re.compile(
     r"golang|(?<![a-z])go(?![a-z])|backend|back-end|back end|бэкенд|бекенд|full-?stack|full stack|фулстек|фуллстек"
-    r"|software (engineer|developer)|разработчик|программист|developer|engineer", re.I)
+    r"|software (engineer|developer)|разработчик|программист|developer|(backend|back-end|platform|server|api|systems?|product|application|go) engineer", re.I)
 NON_DEV_RE = re.compile(
     r"front-?end|фронтенд|android|\bios\b|mobile|мобильн|\bqa\b|tester|тестировщик|\b1[сc]\b|designer|дизайн"
-    r"|sales|продаж|marketing|маркет|analyst|аналитик|devops|\bsre\b|data scientist|data engineer|machine learning|\bml\b"
+    r"|sales|продаж|marketing|маркет|analyst|аналитик|devops|devsecops|security|\bsre\b|analytics|automation engineer|head of|solutions? engineer|data scientist|data engineer|machine learning|\bml\b"
     r"|support|поддержк|manager|менеджер|recruit|\bhr\b|intern\b|internship|trainee|стаж[её]р|unity|game dev"
     r"|embedded|sap\b|salesforce|abap|low-?code|rpa\b|creatio", re.I)
 OTHER_LANG_RE = re.compile(r"\bjava\b(?!script)|\bphp\b|\.net\b|\bc#|\bpython\b|node\.?js|\bruby\b|\bscala\b|\bkotlin\b|c\+\+|\brust\b|\belixir\b", re.I)
@@ -166,6 +166,8 @@ def rss(url, tag, need_go_filter=True):
         desc = clean(it.findtext("description"))
         if need_go_filter and not is_role(title, desc):
             continue
+        if re.search(r"\|\s*(US|USA|United States|Canada|UK|North America|Americas)\s*\|", title):
+            continue  # WWR puts region-only postings as "Company: Role | US | Remote"
         pub = it.findtext("pubDate") or ""
         try:
             pub = dt.datetime.strptime(pub[:25].strip(), "%a, %d %b %Y %H:%M:%S").date().isoformat()
@@ -384,8 +386,12 @@ def telegram(channel, query=""):
         if not m:
             continue
         text = clean(m.group(1).replace("<br/>", "\n").replace("<br>", "\n"), 3000)
-        first = clean(re.split(r"[\n.!]", html.unescape(STRIP_TAGS.sub("\n", m.group(1).replace("<br/>", "\n"))).strip())[0], 160)
+        lines = [clean(x, 160) for x in html.unescape(STRIP_TAGS.sub("\n", m.group(1).replace("<br/>", "\n"))).split("\n")]
+        lines = [x for x in lines if re.search(r"[A-Za-zА-Яа-яЁё]{3}", re.sub(r"#\w+", "", x))]
+        first = re.sub(r"^(вакансия|vacancy)\s*[:—-]\s*", "", lines[0], flags=re.I) if lines else ""
         if not re.search(r"ваканси|vacanc|hiring|ищем|требуется|в поиске|#job|#вакан", text, re.I):
+            continue
+        if re.search(r"ментор|менторств|курс[аеуы]? |вебинар|конференци|розыгрыш|получить оффер|mentorship", text, re.I):
             continue
         if not is_role(first, text) and not (GO_TEXT_RE.search(text) and ROLE_TITLE_RE.search(text)):
             continue
@@ -414,7 +420,7 @@ def enbek():
                 href, vid, after = parts[i], parts[i + 1], parts[i + 2]
                 if vid in ids:
                     continue
-                card = clean(after[:4000], 1000)
+                card = clean(after.split(">", 1)[-1][:4000], 1000)
                 card = card.split("Опубликовано")[0] + ("Опубликовано" + card.split("Опубликовано")[1][:11] if "Опубликовано" in card else "")
                 city = ENBEK_CITY_RE.search(card)
                 if not city:
@@ -426,23 +432,6 @@ def enbek():
                 pub = re.search(r"Опубликовано (\d\d)\.(\d\d)\.(\d{4})", card)
                 out.append(item("enbek", vid, title, "", city.group(1), "https://www.enbek.kz" + href,
                                 f"{pub.group(3)}-{pub.group(2)}-{pub.group(1)}" if pub else "", card))
-    return out
-
-
-def justjoin():
-    """JustJoin.it (Poland): Go and backend offers that are fully remote. Endpoint is unofficial."""
-    out = []
-    data = json.loads(get("https://api.justjoin.it/v2/user-panel/offers?" + urllib.parse.urlencode(
-        [("categories[]", "go"), ("workplaceType[]", "remote"), ("perPage", 100), ("sortBy", "published"),
-         ("orderBy", "DESC"), ("page", 1)]), extra={"Version": "2"}))
-    for j in data.get("data", []):
-        title = j.get("title", "")
-        if not is_role(title, " ".join(j.get("requiredSkills") or []) + " golang"):
-            continue
-        slug = j.get("slug", "")
-        out.append(item("justjoin", slug, title, j.get("companyName", ""),
-                        f"{j.get('city', '')} {j.get('workplaceType', '')}", f"https://justjoin.it/job-offer/{slug}",
-                        j.get("publishedAt", ""), ", ".join(j.get("requiredSkills") or []), "remote"))
     return out
 
 
@@ -463,7 +452,6 @@ SOURCES = [
     ("Telegram @devkz_jobs #go", lambda: telegram("devkz_jobs", "#go")),
     ("Telegram @GolangJobsit", lambda: telegram("GolangJobsit")),
     ("enbek.kz", enbek),
-    ("JustJoin.it (remote)", justjoin),
     ("Tabby (сайт)", lambda: pinpoint("tabby", "Tabby")),
     ("XM (сайт)", lambda: lever("xm", "XM")),
     ("Gcore (сайт)", lambda: smartrecruiters("Gcore", "Gcore")),
