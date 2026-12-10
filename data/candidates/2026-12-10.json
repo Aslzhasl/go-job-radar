@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-10",
+ "sources": [
+  {
+   "source": "hh.kz (Казахстан)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17968727751658d8689dfed9b1282001\"}"
+  },
+  {
+   "source": "hh (удалённо, любая страна)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17968727756960b980c3258c9b8a4001\"}"
+  },
+  {
+   "source": "Habr Career",
+   "ok": true,
+   "found": 15,
+   "new": 0
+  },
+  {
+   "source": "Djinni",
+   "ok": true,
+   "found": 17,
+   "new": 1
+  },
+  {
+   "source": "We Work Remotely",
+   "ok": true,
+   "found": 1,
+   "new": 0
+  },
+  {
+   "source": "Remotive",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RemoteOK",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "GitHub Careers",
+   "ok": true,
+   "found": 46,
+   "new": 2
+  },
+  {
+   "source": "Himalayas",
+   "ok": true,
+   "found": 20,
+   "new": 0
+  },
+  {
+   "source": "Jobicy",
+   "ok": true,
+   "found": 17,
+   "new": 0
+  },
+  {
+   "source": "Tabby (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "XM (сайт)",
+   "ok": true,
+   "found": 6,
+   "new": 1
+  },
+  {
+   "source": "Gcore (сайт)",
+   "ok": true,
+   "found": 3,
+   "new": 0
+  },
+  {
+   "source": "JustMarkets (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RubyLabs (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Woven by Toyota (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Canonical (сайт)",
+   "ok": true,
+   "found": 31,
+   "new": 0
+  }
+ ],
+ "count": 4,
+ "vacancies": [
+  {
+   "id": "djinni:https://djinni.co/jobs/861822-golang-developer/",
+   "source": "djinni",
+   "title": "Golang Developer",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-09",
+   "url": "https://djinni.co/jobs/861822-golang-developer/",
+   "summary": "Location: Cyprus (candidates must be based in Cyprus) Format: Hybrid, with 1-2 days per week in the office Infingame is extending an invitation to accomplished professionals to become an integral part of our dynamic company as a Senior Golang Developer. We are on the lookout for motivated individuals ready to join our team. Your contribution will be instrumental in delivering our top-notch products and services, collaborating with some of the most professional minds in the industry, and driving your continued growth and development. Infingame operates as a B2B aggregator for the iGaming sector"
+  },
+  {
+   "id": "github:9153",
+   "source": "github-careers",
+   "title": "Senior Software Engineer, Copilot Cloud Web",
+   "company": "GitHub",
+   "location": "United States",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-09",
+   "url": "https://githubinc.jibeapply.com/jobs/9153?lang=en-us",
+   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview GitHub Copilot is redefining how the world builds software — empowering millions of developers to move faster, think bigger, and focus on what matters most. We’re looking for a Senior Software Engineer "
+  },
+  {
+   "id": "github:8559",
+   "source": "github-careers",
+   "title": "Staff Software Engineer, Ecosystem Events",
+   "company": "GitHub",
+   "location": "United States",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-09",
+   "url": "https://githubinc.jibeapply.com/jobs/8559?lang=en-us",
+   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview As a software engineer on GitHub’s Ecosystem Events team, you will build and operate the webhooks platform that powers third-party integrations and many of GitHub’s flagship products. You will work with"
+  },
+  {
+   "id": "lever-xm:a058c2c3-8772-493b-9c2c-601c004a5c94",
+   "source": "lever-xm",
+   "title": "Senior Java Developers",
+   "company": "XM",
+   "location": "Limassol hybrid",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2023-02-08",
+   "url": "https://jobs.eu.lever.co/xm/a058c2c3-8772-493b-9c2c-601c004a5c94",
+   "summary": "The Role: Our team is expanding and we are hiring several high caliber Senior Java Developers to join our fast-growing team. If you believe that technology is a creative tool, and you are keen on adhering to the pace of development while being a part of a team, this is the position for you. You will become a member of the strong engineering team and will be engaged in the development of the next generation trading applications of the company which will, in turn, allow you to impact successfully the company’s business. As a Senior Java Developer, you will be responsible for the creation and enh"
+  }
+ ]
+}
