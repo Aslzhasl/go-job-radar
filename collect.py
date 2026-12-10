@@ -22,7 +22,7 @@ SEEN_PATH = os.path.join(DATA, "seen.json")
 KEEP_SEEN_DAYS = 120
 
 GO_RE = re.compile(r"(?<![a-zа-я])(golang|go|го)(?![a-zа-я])|go-?разраб|go-?developer|go-?engineer", re.I)
-EXCLUDE_RE = re.compile(r"junior|trainee|intern|стаж[её]р|джун|frontend|фронтенд|android|ios\b|qa\b|тестировщик|1с|1c|designer|дизайнер|sales|продаж", re.I)
+EXCLUDE_RE = re.compile(r"trainee|intern\b|internship|стаж[её]р|frontend|фронтенд|android|ios\b|qa\b|тестировщик|1с|1c|designer|дизайнер|sales|продаж", re.I)
 STRIP_TAGS = re.compile(r"<[^>]+>")
 
 
@@ -54,11 +54,83 @@ def is_go_role(title, body=""):
     return bool(eng_title and go_in_text)
 
 
+
+# ---------- broad matching (Asl, 2026-12-10) ----------
+# Any Go, backend or fullstack developer role where the stack roughly fits.
+# Years of experience and seniority are NOT filtered, only reported in "flags".
+
+ROLE_TITLE_RE = re.compile(
+    r"golang|(?<![a-z])go(?![a-z])|backend|back-end|back end|бэкенд|бекенд|full-?stack|full stack|фулстек|фуллстек"
+    r"|software (engineer|developer)|разработчик|программист|developer|engineer", re.I)
+NON_DEV_RE = re.compile(
+    r"front-?end|фронтенд|android|\bios\b|mobile|мобильн|\bqa\b|tester|тестировщик|\b1[сc]\b|designer|дизайн"
+    r"|sales|продаж|marketing|маркет|analyst|аналитик|devops|\bsre\b|data scientist|data engineer|machine learning|\bml\b"
+    r"|support|поддержк|manager|менеджер|recruit|\bhr\b|intern\b|internship|trainee|стаж[её]р|unity|game dev"
+    r"|embedded|sap\b|salesforce|abap|low-?code|rpa\b|creatio", re.I)
+OTHER_LANG_RE = re.compile(r"\bjava\b(?!script)|\bphp\b|\.net\b|\bc#|\bpython\b|node\.?js|\bruby\b|\bscala\b|\bkotlin\b|c\+\+|\brust\b|\belixir\b", re.I)
+STACK_TERMS = ["postgres", "microservice", "микросервис", "grpc", "kafka", "rabbitmq", "redis", "docker",
+               "kubernetes", "k8s", "rest api", "elasticsearch", "nats", "mongodb", "clickhouse", "highload",
+               "высоконагруж", "distributed", "распредел"]
+GO_TEXT_RE = re.compile(r"\bgolang\b|\bGo\b(?=[ ,/)(.;:])|\bgo-?разраб|\bGo-?developer", re.I)
+YEARS_RE = re.compile(r"(\d{1,2})\s*\+?\s*(?:years|year|yrs|лет|года|год)", re.I)
+LEVEL_RE = [("lead", re.compile(r"\blead\b|лид|тимлид|head of|architect|архитектор|principal|staff", re.I)),
+            ("senior", re.compile(r"senior|сеньор|старш|ведущ", re.I)),
+            ("junior", re.compile(r"junior|джун|младш", re.I)),
+            ("middle", re.compile(r"middle|мидл", re.I))]
+
+
+def stack_fit(title, body=""):
+    """0..10: Go counts most, then the rest of Asl's stack."""
+    text = f"{title} {body}"
+    score = 5 if GO_TEXT_RE.search(text) or re.search(r"golang|(?<![a-zа-я])go(?![a-zа-я])", title, re.I) else 0
+    low = text.lower()
+    score += min(5, sum(1 for t in STACK_TERMS if t in low))
+    return score
+
+
+def flags(title, body=""):
+    text = f"{title} {body}"
+    level = next((name for name, rx in LEVEL_RE if rx.search(title)), "")
+    years = [int(y) for y in YEARS_RE.findall(text) if 0 < int(y) < 20]
+    return {"level": level, "years": max(years) if years else None, "fit": stack_fit(title, body)}
+
+
+def is_role(title, body=""):
+    """Broad rule: a developer role whose stack roughly fits. Go roles always pass."""
+    if is_go_role(title, body):
+        return True
+    full = re.search(r"full-?stack|full stack|фулстек|фуллстек", title, re.I)
+    if NON_DEV_RE.search(title) and not full:
+        return False
+    if not ROLE_TITLE_RE.search(title):
+        return False
+    fit = stack_fit(title, body)
+    if OTHER_LANG_RE.search(title) and fit < 5:
+        return False  # e.g. "Senior Java Developer" with no Go in the text
+    return fit >= 2 or bool(re.search(r"backend|back-end|бэкенд|бекенд|full-?stack|фулстек", title, re.I))
+
+
+KZ_OK_RE = re.compile(r"kazakhstan|казахстан|almaty|алматы|astana|астана|worldwide|anywhere|global|emea|\bcis\b|снг"
+                      r"|central asia|asia|europe|европ|world|remote$|^remote|any location", re.I)
+
+
+def kz_eligible(location):
+    """'yes' / 'maybe' / 'no' for location strings from remote boards."""
+    loc = (location or "").strip()
+    if not loc:
+        return "maybe"
+    if re.search(r"kazakhstan|казахстан|almaty|алматы|astana|астана|worldwide|anywhere|global|\bcis\b|снг", loc, re.I):
+        return "yes"
+    if KZ_OK_RE.search(loc):
+        return "maybe"
+    return "no"
+
+
 # ---------- sources ----------
 
 def hh(params, tag):
     base = "https://api.hh.ru/vacancies?"
-    q = {"text": "golang OR go-разработчик OR \"go developer\" OR \"go engineer\" OR \"go backend\"",
+    q = {"text": "golang OR go-разработчик OR \"go developer\" OR \"go engineer\" OR backend OR бэкенд OR fullstack OR фулстек",
          "search_field": "name", "period": 3, "per_page": 100, "order_by": "publication_time"}
     q.update(params)
     data = json.loads(get(base + urllib.parse.urlencode(q), extra={"HH-User-Agent": UA}))
@@ -92,7 +164,7 @@ def rss(url, tag, need_go_filter=True):
         title = clean(it.findtext("title"), 200)
         link = (it.findtext("link") or "").strip().split("?utm_")[0]
         desc = clean(it.findtext("description"))
-        if need_go_filter and not is_go_role(title, desc):
+        if need_go_filter and not is_role(title, desc):
             continue
         pub = it.findtext("pubDate") or ""
         try:
@@ -106,30 +178,36 @@ def rss(url, tag, need_go_filter=True):
 
 
 def remotive():
-    data = json.loads(get("https://remotive.com/api/remote-jobs?search=golang&limit=100"))
-    out = []
-    for j in data.get("jobs", []):
-        if not is_go_role(j.get("title", ""), j.get("description", "")):
-            continue
-        out.append({"id": f"remotive:{j['id']}", "source": "remotive", "title": j.get("title", ""),
-                    "company": j.get("company_name", ""), "location": j.get("candidate_required_location", ""),
-                    "format": "remote", "experience": "", "salary": j.get("salary", ""),
-                    "published": (j.get("publication_date") or "")[:10], "url": j.get("url", ""),
-                    "summary": clean(j.get("description"))})
+    out, ids = [], set()
+    for term in ("golang", "backend"):
+        data = json.loads(get("https://remotive.com/api/remote-jobs?" + urllib.parse.urlencode({"search": term, "limit": 100})))
+        for j in data.get("jobs", []):
+            loc = j.get("candidate_required_location", "")
+            if j["id"] in ids or not is_role(j.get("title", ""), j.get("description", "")) or kz_eligible(loc) == "no":
+                continue
+            ids.add(j["id"])
+            out.append({"id": f"remotive:{j['id']}", "source": "remotive", "title": j.get("title", ""),
+                        "company": j.get("company_name", ""), "location": loc,
+                        "format": "remote", "experience": "", "salary": j.get("salary", ""),
+                        "published": (j.get("publication_date") or "")[:10], "url": j.get("url", ""),
+                        "summary": clean(j.get("description"))})
     return out
 
 
 def remoteok():
-    data = json.loads(get("https://remoteok.com/api?tag=golang"))
-    out = []
-    for j in data[1:]:
-        if not is_go_role(j.get("position", ""), j.get("description", "")):
-            continue
-        sal = f"{j.get('salary_min') or ''}–{j.get('salary_max') or ''} USD" if j.get("salary_min") else ""
-        out.append({"id": f"remoteok:{j.get('id')}", "source": "remoteok", "title": j.get("position", ""),
-                    "company": j.get("company", ""), "location": j.get("location", ""), "format": "remote",
-                    "experience": "", "salary": sal, "published": (j.get("date") or "")[:10],
-                    "url": j.get("url", ""), "summary": clean(j.get("description"))})
+    out, ids = [], set()
+    for tag in ("golang", "backend"):
+        data = json.loads(get(f"https://remoteok.com/api?tag={tag}"))
+        for j in data[1:]:
+            loc = j.get("location", "")
+            if j.get("id") in ids or not is_role(j.get("position", ""), j.get("description", "")) or kz_eligible(loc) == "no":
+                continue
+            ids.add(j.get("id"))
+            sal = f"{j.get('salary_min') or ''}–{j.get('salary_max') or ''} USD" if j.get("salary_min") else ""
+            out.append({"id": f"remoteok:{j.get('id')}", "source": "remoteok", "title": j.get("position", ""),
+                        "company": j.get("company", ""), "location": loc, "format": "remote",
+                        "experience": "", "salary": sal, "published": (j.get("date") or "")[:10],
+                        "url": j.get("url", ""), "summary": clean(j.get("description"))})
     return out
 
 
@@ -154,6 +232,8 @@ def github_careers():
             rid = d.get("req_id") or d.get("slug") or ""
             locs = d.get("full_location") or d.get("location_name") or ", ".join(
                 x for x in (d.get("city"), d.get("country")) if x)
+            if kz_eligible(locs) == "no" and "remote" not in (locs or "").lower():
+                continue
             url = ((d.get("meta_data") or {}).get("canonical_url")
                    or f"{base}/careers-home/jobs/{rid}?lang=en-us")
             out.append({"id": f"github:{rid}", "source": "github-careers", "title": title,
@@ -174,13 +254,14 @@ BACKEND_TITLE = re.compile(r"backend|back-end|software engineer|platform enginee
 def is_wanted(title, body, any_backend):
     if is_go_role(title, body):
         return True
-    return any_backend and not EXCLUDE_RE.search(title) and bool(BACKEND_TITLE.search(title))
+    return any_backend and is_role(title, body)
 
 
 def item(tag, rid, title, company, location, url, published="", body="", fmt=""):
     return {"id": f"{tag}:{rid}", "source": tag, "title": clean(title, 200), "company": company,
             "location": clean(location, 200), "format": fmt, "experience": "", "salary": "",
-            "published": str(published or "")[:10], "url": (url or "").split("?utm_")[0], "summary": clean(body)}
+            "published": str(published or "")[:10], "url": (url or "").split("?utm_")[0], "summary": clean(body),
+            "flags": flags(title, clean(body, 4000))}
 
 
 def ms_date(v):
@@ -253,28 +334,115 @@ def pinpoint(slug, company):
 
 
 def himalayas():
-    out = []
-    data = json.loads(get("https://himalayas.app/jobs/api/search?q=golang&sort=recent"))
-    for j in data.get("jobs", []):
-        body = j.get("description", "") or j.get("excerpt", "")
-        if not is_go_role(j.get("title", ""), body + " golang"):
-            continue
-        locs = ", ".join(j.get("locationRestrictions") or []) or "Worldwide"
-        out.append(item("himalayas", j.get("guid") or j.get("applicationLink"), j.get("title", ""),
-                        j.get("companyName", ""), locs, j.get("applicationLink") or j.get("guid", ""),
-                        ms_date(j.get("pubDate")), body, "remote"))
+    out, ids = [], set()
+    for term in ("golang", "backend"):
+        data = json.loads(get("https://himalayas.app/jobs/api/search?" + urllib.parse.urlencode({"q": term, "sort": "recent"})))
+        for j in data.get("jobs", []):
+            body = j.get("description", "") or j.get("excerpt", "")
+            rid = j.get("guid") or j.get("applicationLink")
+            restr = j.get("locationRestrictions") or []
+            locs = ", ".join(restr) or "Worldwide"
+            if rid in ids or not is_role(j.get("title", ""), body):
+                continue
+            if restr and not any(re.search(r"kazakhstan|worldwide|anywhere", x, re.I) for x in restr):
+                continue  # explicit country list without Kazakhstan
+            ids.add(rid)
+            out.append(item("himalayas", rid, j.get("title", ""), j.get("companyName", ""), locs,
+                            j.get("applicationLink") or j.get("guid", ""), ms_date(j.get("pubDate")), body, "remote"))
     return out
 
 
 def jobicy():
+    out, ids = [], set()
+    for tag in ("golang", "backend"):
+        data = json.loads(get(f"https://jobicy.com/api/v2/remote-jobs?count=50&tag={tag}"))
+        for j in data.get("jobs", []):
+            body = j.get("jobDescription", "") or j.get("jobExcerpt", "")
+            geo = j.get("jobGeo", "")
+            if j.get("id") in ids or not is_role(j.get("jobTitle", ""), body) or kz_eligible(geo) == "no":
+                continue
+            ids.add(j.get("id"))
+            out.append(item("jobicy", j.get("id"), j.get("jobTitle", ""), j.get("companyName", ""),
+                            geo, j.get("url", ""), j.get("pubDate", ""), body, "remote"))
+    return out
+
+
+# ---------- Kazakhstan sources without an API (HTML pages) ----------
+
+TG_POST_RE = re.compile(r'data-post="([\w_]+/\d+)"(.*?)(?=data-post="|\Z)', re.S)
+TG_TEXT_RE = re.compile(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', re.S)
+TG_TIME_RE = re.compile(r'<time datetime="([^"]+)"')
+
+
+def telegram(channel, query=""):
+    """Public channel preview t.me/s/<channel>: the newest ~20 posts with dates."""
+    url = f"https://t.me/s/{channel}" + (f"?q={urllib.parse.quote(query)}" if query else "")
+    page = get(url, accept="text/html").decode("utf-8", "replace")
     out = []
-    data = json.loads(get("https://jobicy.com/api/v2/remote-jobs?count=50&tag=golang"))
-    for j in data.get("jobs", []):
-        body = j.get("jobDescription", "") or j.get("jobExcerpt", "")
-        if not is_go_role(j.get("jobTitle", ""), body + " golang"):
+    for post, chunk in TG_POST_RE.findall(page):
+        m = TG_TEXT_RE.search(chunk)
+        if not m:
             continue
-        out.append(item("jobicy", j.get("id"), j.get("jobTitle", ""), j.get("companyName", ""),
-                        j.get("jobGeo", ""), j.get("url", ""), j.get("pubDate", ""), body, "remote"))
+        text = clean(m.group(1).replace("<br/>", "\n").replace("<br>", "\n"), 3000)
+        first = clean(re.split(r"[\n.!]", html.unescape(STRIP_TAGS.sub("\n", m.group(1).replace("<br/>", "\n"))).strip())[0], 160)
+        if not re.search(r"ваканси|vacanc|hiring|ищем|требуется|в поиске|#job|#вакан", text, re.I):
+            continue
+        if not is_role(first, text) and not (GO_TEXT_RE.search(text) and ROLE_TITLE_RE.search(text)):
+            continue
+        t = TG_TIME_RE.search(chunk)
+        loc = ", ".join(sorted({c for c in ("Алматы", "Астана", "удалённо") if re.search(
+            {"Алматы": r"алмат|almaty", "Астана": r"астан|astana", "удалённо": r"удал[её]н|remote"}[c], text, re.I)}))
+        out.append(item("tg-" + channel, post, first or text[:120], "", loc, f"https://t.me/{post}",
+                        (t.group(1) if t else "")[:10], text))
+    return out
+
+
+ENBEK_CITY_RE = re.compile(r"г\.\s*(Астана|Алматы)")
+
+
+def enbek():
+    """enbek.kz (state job exchange): search pages, Astana and Almaty only."""
+    out, ids = [], set()
+    for q in ("golang", "backend", "бэкенд", "разработчик программного обеспечения", "fullstack", "программист приложений"):
+        for page in (1, 2, 3):
+            raw = get("https://www.enbek.kz/ru/search/vacancy?" + urllib.parse.urlencode({"prof": q, "page": page}),
+                      accept="text/html").decode("utf-8", "replace")
+            parts = re.split(r'href="(/ru/vacancy/[^"]*~(\d+))"', raw)
+            if len(parts) < 4:
+                break
+            for i in range(1, len(parts) - 2, 3):
+                href, vid, after = parts[i], parts[i + 1], parts[i + 2]
+                if vid in ids:
+                    continue
+                card = clean(after[:4000], 1000)
+                card = card.split("Опубликовано")[0] + ("Опубликовано" + card.split("Опубликовано")[1][:11] if "Опубликовано" in card else "")
+                city = ENBEK_CITY_RE.search(card)
+                if not city:
+                    continue
+                title = card[:150]
+                if not is_role(title, card):
+                    continue
+                ids.add(vid)
+                pub = re.search(r"Опубликовано (\d\d)\.(\d\d)\.(\d{4})", card)
+                out.append(item("enbek", vid, title, "", city.group(1), "https://www.enbek.kz" + href,
+                                f"{pub.group(3)}-{pub.group(2)}-{pub.group(1)}" if pub else "", card))
+    return out
+
+
+def justjoin():
+    """JustJoin.it (Poland): Go and backend offers that are fully remote. Endpoint is unofficial."""
+    out = []
+    data = json.loads(get("https://api.justjoin.it/v2/user-panel/offers?" + urllib.parse.urlencode(
+        [("categories[]", "go"), ("workplaceType[]", "remote"), ("perPage", 100), ("sortBy", "published"),
+         ("orderBy", "DESC"), ("page", 1)]), extra={"Version": "2"}))
+    for j in data.get("data", []):
+        title = j.get("title", "")
+        if not is_role(title, " ".join(j.get("requiredSkills") or []) + " golang"):
+            continue
+        slug = j.get("slug", "")
+        out.append(item("justjoin", slug, title, j.get("companyName", ""),
+                        f"{j.get('city', '')} {j.get('workplaceType', '')}", f"https://justjoin.it/job-offer/{slug}",
+                        j.get("publishedAt", ""), ", ".join(j.get("requiredSkills") or []), "remote"))
     return out
 
 
@@ -282,6 +450,7 @@ SOURCES = [
     ("hh.kz (Казахстан)", lambda: hh({"area": 40}, "hh.kz")),
     ("hh (удалённо, любая страна)", lambda: hh({"work_format": "REMOTE"}, "hh-remote")),
     ("Habr Career", lambda: rss("https://career.habr.com/vacancies/rss?q=golang&type=all&sort=date", "habr")),
+    ("Habr Career (backend)", lambda: rss("https://career.habr.com/vacancies/rss?q=backend&type=all&sort=date", "habr")),
     ("Djinni", lambda: rss("https://djinni.co/jobs/rss/?primary_keyword=Golang", "djinni", need_go_filter=False)),
     ("We Work Remotely", lambda: rss("https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss", "wwr")),
     ("Remotive", remotive),
@@ -289,6 +458,12 @@ SOURCES = [
     ("GitHub Careers", github_careers),
     ("Himalayas", himalayas),
     ("Jobicy", jobicy),
+    ("Telegram @go_kz_vacancy", lambda: telegram("go_kz_vacancy")),
+    ("Telegram @devkz_jobs", lambda: telegram("devkz_jobs")),
+    ("Telegram @devkz_jobs #go", lambda: telegram("devkz_jobs", "#go")),
+    ("Telegram @GolangJobsit", lambda: telegram("GolangJobsit")),
+    ("enbek.kz", enbek),
+    ("JustJoin.it (remote)", justjoin),
     ("Tabby (сайт)", lambda: pinpoint("tabby", "Tabby")),
     ("XM (сайт)", lambda: lever("xm", "XM")),
     ("Gcore (сайт)", lambda: smartrecruiters("Gcore", "Gcore")),
@@ -320,6 +495,20 @@ def main():
             seen[i["id"]] = today
         fresh.extend(new)
         report.append({"source": name, "ok": True, "found": len(items), "new": len(new)})
+
+    for i in fresh:
+        f = i.get("flags") or flags(i.get("title", ""), i.get("summary", ""))
+        if i.get("location") and i.get("source") not in ("hh.kz", "enbek") and not i["source"].startswith("tg-"):
+            f["kz"] = kz_eligible(i["location"])
+        i["flags"] = f
+
+    if os.environ.get("DRY_RUN"):
+        for r in report:
+            print(r)
+        for i in fresh:
+            print(f"- [{i['source']}] {i['title'][:90]} | {i.get('company','')} | {i.get('location','')[:40]} | {i['flags']} | {i['url']}")
+        print(f"DRY RUN: {len(fresh)} vacancies, nothing written")
+        return 0
 
     # same vacancy from two hh queries: keep one
     uniq, ids = [], set()
