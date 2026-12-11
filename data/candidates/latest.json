@@ -1,15 +1,15 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179694388250917058a958574737b003\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179700257552107fe198fc15f956b005\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179694388331388efa8dec75599bc008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17970025759697e26b4e88146fefd004\"}"
   },
   {
    "source": "Habr Career",
@@ -21,7 +21,7 @@
    "source": "Djinni",
    "ok": true,
    "found": 20,
-   "new": 3
+   "new": 2
   },
   {
    "source": "We Work Remotely",
@@ -44,20 +44,20 @@
   {
    "source": "GitHub Careers",
    "ok": true,
-   "found": 47,
-   "new": 2
+   "found": 46,
+   "new": 0
   },
   {
    "source": "Himalayas",
    "ok": true,
    "found": 20,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 15,
-   "new": 0
+   "found": 17,
+   "new": 2
   },
   {
    "source": "Tabby (сайт)",
@@ -102,137 +102,59 @@
    "new": 0
   }
  ],
- "count": 10,
+ "count": 4,
  "vacancies": [
   {
-   "id": "djinni:https://djinni.co/jobs/861822-golang-developer/",
+   "id": "djinni:https://djinni.co/jobs/862180-senior-golang-developer/",
    "source": "djinni",
-   "title": "Golang Developer",
+   "title": "Senior Golang Developer",
    "company": "",
    "location": "",
    "format": "",
    "experience": "",
    "salary": "",
-   "published": "2026-12-09",
-   "url": "https://djinni.co/jobs/861822-golang-developer/",
-   "summary": "Location: Cyprus (candidates must be based in Cyprus) Format: Hybrid, with 1-2 days per week in the office Infingame is extending an invitation to accomplished professionals to become an integral part of our dynamic company as a Senior Golang Developer. We are on the lookout for motivated individuals ready to join our team. Your contribution will be instrumental in delivering our top-notch products and services, collaborating with some of the most professional minds in the industry, and driving your continued growth and development. Infingame operates as a B2B aggregator for the iGaming sector"
+   "published": "2026-12-11",
+   "url": "https://djinni.co/jobs/862180-senior-golang-developer/",
+   "summary": "Project Description: Our Client is one of the leading manufactures of dental and oral health products. As part of Company strategic evolution, we participate in development of new cloud platform which will combine high quality of current intellectual property Company has, with power of Cloud technologies. As part of team you will have unique chance to increase quality of dental services all over the world and work with professionals from all over the world on high loaded demanded system Responsibilities: - Development of new components of system - Active participation in architecture of backen"
   },
   {
-   "id": "github:9153",
-   "source": "github-careers",
-   "title": "Senior Software Engineer, Copilot Cloud Web",
-   "company": "GitHub",
-   "location": "United States",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-09",
-   "url": "https://githubinc.jibeapply.com/jobs/9153?lang=en-us",
-   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview GitHub Copilot is redefining how the world builds software — empowering millions of developers to move faster, think bigger, and focus on what matters most. We’re looking for a Senior Software Engineer "
-  },
-  {
-   "id": "github:8559",
-   "source": "github-careers",
-   "title": "Staff Software Engineer, Ecosystem Events",
-   "company": "GitHub",
-   "location": "United States",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-09",
-   "url": "https://githubinc.jibeapply.com/jobs/8559?lang=en-us",
-   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview As a software engineer on GitHub’s Ecosystem Events team, you will build and operate the webhooks platform that powers third-party integrations and many of GitHub’s flagship products. You will work with"
-  },
-  {
-   "id": "lever-xm:a058c2c3-8772-493b-9c2c-601c004a5c94",
-   "source": "lever-xm",
-   "title": "Senior Java Developers",
-   "company": "XM",
-   "location": "Limassol hybrid",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2023-02-08",
-   "url": "https://jobs.eu.lever.co/xm/a058c2c3-8772-493b-9c2c-601c004a5c94",
-   "summary": "The Role: Our team is expanding and we are hiring several high caliber Senior Java Developers to join our fast-growing team. If you believe that technology is a creative tool, and you are keen on adhering to the pace of development while being a part of a team, this is the position for you. You will become a member of the strong engineering team and will be engaged in the development of the next generation trading applications of the company which will, in turn, allow you to impact successfully the company’s business. As a Senior Java Developer, you will be responsible for the creation and enh"
-  },
-  {
-   "id": "djinni:https://djinni.co/jobs/862015-full-stack-developer-go-flutter-cloud/",
+   "id": "djinni:https://djinni.co/jobs/862165-senior-golang-developer-with-cloud-developmen/",
    "source": "djinni",
-   "title": "Full-stack Developer (Go, Flutter, Cloud)",
+   "title": "Senior Golang Developer with Cloud Development (ideally GCP)",
    "company": "",
    "location": "",
    "format": "",
    "experience": "",
    "salary": "",
-   "published": "2026-12-10",
-   "url": "https://djinni.co/jobs/862015-full-stack-developer-go-flutter-cloud/",
-   "summary": "Our Client is one of the leading manufactures of dental and oral health products. As part of Company's strategic evolution, we participate in development of a new cloud platform that will combine the high quality of the current intellectual property the Company has, with the power of Cloud technologies. As part of the team you will have a unique chance to increase the quality of dental services all over the world and work with professionals from all over the world on a high loaded demanded system Responsibilities: - Development of new components of system - Active participation in architecture"
+   "published": "2026-12-11",
+   "url": "https://djinni.co/jobs/862165-senior-golang-developer-with-cloud-developmen/",
+   "summary": "Our Client is one of the leading manufactures of dental and oral health products. As part of Company strategic evolution, we participate in development of new cloud platform which will combine high quality of current intellectual property Company has, with power of Cloud technologies. As part of team you will have unique chance to increase quality of dental services all over the world and work with professionals from all over the world on high loaded demanded system. Responsibilities: - Development of new components of system - Active participation in architecture of backend - Participation in"
   },
   {
-   "id": "djinni:https://djinni.co/jobs/861991-senior-full-stack-developer-go-flutter-cloud/",
-   "source": "djinni",
-   "title": "Senior Full-stack Developer (Go, Flutter, Cloud)",
-   "company": "",
-   "location": "",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-10",
-   "url": "https://djinni.co/jobs/861991-senior-full-stack-developer-go-flutter-cloud/",
-   "summary": "Our Client is one of the leading manufactures of dental and oral health products. As part of Company's strategic evolution, we participate in development of a new cloud platform that will combine the high quality of the current intellectual property the Company has, with the power of Cloud technologies. As part of the team you will have a unique chance to increase the quality of dental services all over the world and work with professionals from all over the world on a high loaded demanded system Responsibilities: - Development of new components of system - Active participation in architecture"
-  },
-  {
-   "id": "djinni:https://djinni.co/jobs/861990-senior-full-stack-developer-go-flutter-cloud/",
-   "source": "djinni",
-   "title": "Senior Full-stack Developer (Go, Flutter, Cloud)",
-   "company": "",
-   "location": "",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-10",
-   "url": "https://djinni.co/jobs/861990-senior-full-stack-developer-go-flutter-cloud/",
-   "summary": "Project Description: Our Client is one of the leading manufactures of dental and oral health products. As part of Company's strategic evolution, we participate in development of a new cloud platform that will combine the high quality of the current intellectual property the Company has, with the power of Cloud technologies. As part of the team you will have a unique chance to increase the quality of dental services all over the world and work with professionals from all over the world on a high loaded demanded system Responsibilities: - Development of new components of system - Active particip"
-  },
-  {
-   "id": "github:9351",
-   "source": "github-careers",
-   "title": "Senior Software Engineer, Traffic",
-   "company": "GitHub",
-   "location": "United States",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-10",
-   "url": "https://githubinc.jibeapply.com/jobs/9351?lang=en-us",
-   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview GitHub is changing the way the world builds software, and we want you to help lead this effort. The Traffic Team plays a critical role in GitHub's scalability and resiliency. GitHub’s Traffic team is re"
-  },
-  {
-   "id": "github:9054",
-   "source": "github-careers",
-   "title": "Principal Software Engineer, Service Mesh Team",
-   "company": "GitHub",
-   "location": "United States",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-10",
-   "url": "https://githubinc.jibeapply.com/jobs/9054?lang=en-us",
-   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview GitHub is looking for a Principal Software Engineer to join the Service Mesh team. You will set the technical direction for the service mesh that connects and secures the services running the world's la"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/nagarro/jobs/senior-backend-developer-golang",
-   "source": "himalayas",
-   "title": "Senior Backend Developer (Golang)",
-   "company": "Nagarro",
-   "location": "Romania",
+   "id": "jobicy:168467",
+   "source": "jobicy",
+   "title": "Mid/Senior Backend Engineer (Banking)",
+   "company": "Solidgate",
+   "location": "Europe",
    "format": "remote",
    "experience": "",
    "salary": "",
-   "published": "2026-12-10",
-   "url": "https://himalayas.app/companies/nagarro/jobs/senior-backend-developer-golang",
-   "summary": "We are seeking an experienced Backend Developer to take ownership of critical platform services spanning connectivity, data processing, automation, notifications, and authentication. You will design, develop, and maintain the core backend infrastructure that powers the entire platform, working closely with cross-functional teams to deliver robust, scalable solutions. This role requires strong technical expertise across multiple domains, from protocol implementations and data processing to scripting engines and security systems. Responsibilities: System Architecture: Design scalable, maintainab"
+   "published": "2026-12-11",
+   "url": "https://jobicy.com/jobs/168467-mid-senior-backend-engineer-banking",
+   "summary": "Our Mission and Vision At Solidgate , our mission is clear: to empower outstanding entrepreneurs to build exceptional internet companies. We exist to fuel the builders — the ones shaping the digital economy — with the financial infrastructure they deserve. To achieve that, we’re on a bold path: to become the #1 payments orchestration platform in the world. We believe the future of payments is shaped by people who think big, take ownership, and bring curiosity and drive to everything they do. That’s exactly the kind of teammates we want on board. We're building the #1 payment orchestrator in th"
+  },
+  {
+   "id": "jobicy:161192",
+   "source": "jobicy",
+   "title": "Software Engineering Manager (Backend SaaS)",
+   "company": "Canonical",
+   "location": "LATAM, Canada, USA",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-11",
+   "url": "https://jobicy.com/jobs/161192-software-engineering-manager-backend-saas",
+   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locatio"
   }
  ]
 }
