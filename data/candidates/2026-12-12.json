@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-12",
+ "sources": [
+  {
+   "source": "hh.kz (Казахстан)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17970687479158e7fe71a52718aab005\"}"
+  },
+  {
+   "source": "hh (удалённо, любая страна)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17970687486645b245a434c26ff60000\"}"
+  },
+  {
+   "source": "Habr Career",
+   "ok": true,
+   "found": 15,
+   "new": 0
+  },
+  {
+   "source": "Djinni",
+   "ok": true,
+   "found": 21,
+   "new": 1
+  },
+  {
+   "source": "We Work Remotely",
+   "ok": true,
+   "found": 1,
+   "new": 0
+  },
+  {
+   "source": "Remotive",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RemoteOK",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "GitHub Careers",
+   "ok": true,
+   "found": 47,
+   "new": 1
+  },
+  {
+   "source": "Himalayas",
+   "ok": true,
+   "found": 20,
+   "new": 2
+  },
+  {
+   "source": "Jobicy",
+   "ok": true,
+   "found": 12,
+   "new": 0
+  },
+  {
+   "source": "Tabby (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "XM (сайт)",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "Gcore (сайт)",
+   "ok": true,
+   "found": 3,
+   "new": 0
+  },
+  {
+   "source": "JustMarkets (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RubyLabs (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Woven by Toyota (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Canonical (сайт)",
+   "ok": true,
+   "found": 31,
+   "new": 0
+  }
+ ],
+ "count": 4,
+ "vacancies": [
+  {
+   "id": "djinni:https://djinni.co/jobs/862206-senior-golang-developer/",
+   "source": "djinni",
+   "title": "Senior Golang Developer",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-11",
+   "url": "https://djinni.co/jobs/862206-senior-golang-developer/",
+   "summary": "Project Description: Our Client is one of the leading manufactures of dental and oral health products. As part of Company strategic evolution, we participate in development of new cloud platform which will combine high quality of current intellectual property Company has, with power of Cloud technologies. As part of team you will have unique chance to increase quality of dental services all over the world and work with professionals from all over the world on high loaded demanded system Responsibilities: - Development of new components of system - Active participation in architecture of backen"
+  },
+  {
+   "id": "github:9417",
+   "source": "github-careers",
+   "title": "Senior Software Engineer, Security Products Growth & Enablement",
+   "company": "GitHub",
+   "location": "United States",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-11",
+   "url": "https://githubinc.jibeapply.com/jobs/9417?lang=en-us",
+   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview The GitHub Security Products Growth & Enablement team is on a mission to help every organization and enterprise adopt and scale GitHub's security products. We build security configurations, policy enfor"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/intetics/jobs/senior-golang-developer",
+   "source": "himalayas",
+   "title": "Senior Golang Developer",
+   "company": "Intetics",
+   "location": "Morocco",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-12",
+   "url": "https://himalayas.app/companies/intetics/jobs/senior-golang-developer",
+   "summary": "Description Intetics , a leading global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is looking for a Senior Golang Developer to enrich its team with a skilled professional who will help drive innovation and deliver cutting-edge solutions. We specialize in high-performance backend development, cloud-native applications, distributed systems, and scalable microservices architectures . Our projects span across various industries, including IoT, cloud computing, fintech"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/kong/jobs/senior-software-engineer-kong-identity",
+   "source": "himalayas",
+   "title": "Senior Software Engineer, Kong Identity",
+   "company": "Kong",
+   "location": "Canada",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-12",
+   "url": "https://himalayas.app/companies/kong/jobs/senior-software-engineer-kong-identity",
+   "summary": "Help the world move AI. At Kong , we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do work that matters, and help build what comes next for technology, we'd love to meet you. About the Kong Identity Team: Kong Identity is the identity layer for everything that calls through Kong : APIs, event streams, LLMs, and MCP servers. We run a mult"
+  }
+ ]
+}
