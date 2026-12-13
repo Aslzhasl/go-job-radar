@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-13",
+ "sources": [
+  {
+   "source": "hh.kz (Казахстан)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17971367773552aa64a21138d33e3003\"}"
+  },
+  {
+   "source": "hh (удалённо, любая страна)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797136778018374891560cb08a02005\"}"
+  },
+  {
+   "source": "Habr Career",
+   "ok": true,
+   "found": 15,
+   "new": 0
+  },
+  {
+   "source": "Djinni",
+   "ok": true,
+   "found": 21,
+   "new": 0
+  },
+  {
+   "source": "We Work Remotely",
+   "ok": true,
+   "found": 1,
+   "new": 0
+  },
+  {
+   "source": "Remotive",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RemoteOK",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "GitHub Careers",
+   "ok": true,
+   "found": 47,
+   "new": 0
+  },
+  {
+   "source": "Himalayas",
+   "ok": true,
+   "found": 20,
+   "new": 1
+  },
+  {
+   "source": "Jobicy",
+   "ok": true,
+   "found": 8,
+   "new": 0
+  },
+  {
+   "source": "Tabby (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "XM (сайт)",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "Gcore (сайт)",
+   "ok": true,
+   "found": 3,
+   "new": 0
+  },
+  {
+   "source": "JustMarkets (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RubyLabs (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Woven by Toyota (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Canonical (сайт)",
+   "ok": true,
+   "found": 31,
+   "new": 0
+  }
+ ],
+ "count": 1,
+ "vacancies": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/bluelight-consulting/jobs/golang-developer-remote-latin-america",
+   "source": "himalayas",
+   "title": "Golang Developer - Remote, Latin America",
+   "company": "Bluelight Consulting",
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-30",
+   "url": "https://himalayas.app/companies/bluelight-consulting/jobs/golang-developer-remote-latin-america",
+   "summary": "Bluelight is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satisfaction. Our mission is not only to create cutting-edge applications but also to foster a collaborative and enriching work environment where each team member can grow and thrive. With a presence across the United States and Central/South America, Bluelight is in an exciting phase of expansion, continually seeking exceptional tale"
+  }
+ ]
+}
