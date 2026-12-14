@@ -1,21 +1,21 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797198953035942649e6e724e471001\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797258569279ae91699a3fe19e44001\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797198953599c32cd5a658bcd57b002\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797258569797f00a8cd24b7a100e005\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
-   "found": 15,
-   "new": 0
+   "found": 16,
+   "new": 1
   },
   {
    "source": "Djinni",
@@ -51,13 +51,13 @@
    "source": "Himalayas",
    "ok": true,
    "found": 20,
-   "new": 1
+   "new": 11
   },
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 12,
-   "new": 4
+   "found": 11,
+   "new": 0
   },
   {
    "source": "Tabby (сайт)",
@@ -102,85 +102,163 @@
    "new": 0
   }
  ],
- "count": 6,
+ "count": 12,
  "vacancies": [
   {
-   "id": "himalayas:https://himalayas.app/companies/bluelight-consulting/jobs/golang-developer-remote-latin-america",
+   "id": "habr:https://career.habr.com/vacancies/1000171103",
+   "source": "habr",
+   "title": "Требуется «Инженер-разработчик дата платформы (Go/Kubernetes)»",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-14",
+   "url": "https://career.habr.com/vacancies/1000171103",
+   "summary": "Компания «Selectel» ищет хорошего специалиста на вакансию «Инженер-разработчик дата платформы (Go/Kubernetes)». Полный рабочий день. Можно удалённо. Требуемые навыки: #senior, #Golang, #Kubernetes, #Linux, #SQL."
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/proofpoint/jobs/backend-golang-developer",
    "source": "himalayas",
-   "title": "Golang Developer - Remote, Latin America",
-   "company": "Bluelight Consulting",
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Brazil, Cayman Islands, Chile, Colombia, Costa Rica, Cuba, Dominica, Dom",
+   "title": "Backend Golang Developer",
+   "company": "Proofpoint",
+   "location": "India",
    "format": "remote",
    "experience": "",
    "salary": "",
-   "published": "2026-11-30",
-   "url": "https://himalayas.app/companies/bluelight-consulting/jobs/golang-developer-remote-latin-america",
-   "summary": "Bluelight is a leading software consultancy dedicated to designing and developing innovative technology that enhances users' lives. With a steadfast commitment to delivering exceptional service to our clients, Bluelight excels in its focus on quality and customer satisfaction. Our mission is not only to create cutting-edge applications but also to foster a collaborative and enriching work environment where each team member can grow and thrive. With a presence across the United States and Central/South America, Bluelight is in an exciting phase of expansion, continually seeking exceptional tale"
+   "published": "2026-12-14",
+   "url": "https://himalayas.app/companies/proofpoint/jobs/backend-golang-developer",
+   "summary": "About Us: Proofpoint is a global leader in human- and agent-centric cybersecurity. We protect how people, data, and AI agents connect across email, cloud, and collaboration tools. Over 80 of the Fortune 100, 10,000 large enterprises, and millions of smaller organizations trust Proofpoint to stop threats, prevent data loss, and build resilience across their people and AI workflows. Our mission is simple: safeguard the digital world and empower people to work securely and confidently. Join us in our pursuit to defend data and protect people. How We Work: At Proofpoint you’ll be part of a global "
   },
   {
-   "id": "himalayas:https://himalayas.app/companies/nvidia/jobs/senior-distributed-software-engineer-golang-dgx-cloud",
+   "id": "himalayas:https://himalayas.app/companies/tecdata-engineering/jobs/senior-backend-engineer-golang-devops",
    "source": "himalayas",
-   "title": "Senior Distributed Software Engineer, Golang - DGX Cloud",
-   "company": "NVIDIA",
+   "title": "Senior Backend Engineer (Golang & DevOps)",
+   "company": "TECDATA ENGINEERING",
+   "location": "Spain",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-28",
+   "url": "https://himalayas.app/companies/tecdata-engineering/jobs/senior-backend-engineer-golang-devops",
+   "summary": "Senior Backend Engineer (Golang & DevOps) Salario bruto anual: 42.000 € Modalidad: 100 % teletrabajo Experiencia: 5-8 años o más Ubicación: España Descripción del puesto Buscamos un/a Senior Backend Engineer especializado/a en Golang y DevOps para participar en el desarrollo y mantenimiento de soluciones backend. La persona seleccionada trabajará en el desarrollo de servicios backend, automatización de procesos de integración y despliegue, y gestión de repositorios y flujos de trabajo colaborativos. Requisitos imprescindibles Experiencia de 5-8 años o más en desarrollo backend. Experiencia sól"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/project-q-gmbh/jobs/staff-senior-software-engineer-hydris-golang-d-f-m",
+   "source": "himalayas",
+   "title": "Staff/Senior Software Engineer - Hydris - Golang (d/f/m)",
+   "company": "Project Q GmbH",
+   "location": "Germany",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-28",
+   "url": "https://himalayas.app/companies/project-q-gmbh/jobs/staff-senior-software-engineer-hydris-golang-d-f-m",
+   "summary": "new challenge About Us Project Q GmbH (\"Q\") is a Germany-based DefenseTech company with offices in Berlin and Munich. We network market-available sensors, effectors, or situational awareness systems into a tactical IoT backbone that reliably provides armed forces and security agencies with cross-domain information superiority — automated, scalable, and cost-efficient. Our solutions integrate seamlessly into existing defense and maritime infrastructures, delivering fast data fusion and AI-enhanced analytics for robust situational awareness in dynamic environments. We build platform-agnostic sys"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-6402409288",
+   "source": "himalayas",
+   "title": "Senior Software Engineer (Golang/Kubernetes)",
+   "company": "Mirantis",
+   "location": "Latvia",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-25",
+   "url": "https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-6402409288",
+   "summary": "We are looking for a highly experienced and driven Senior Software Engineer to join our AI and container cloud infrastructure delivery team. In this role, you will design, develop, and maintain code that extends and customizes CNCF container platform components — including Kubernetes and its ecosystem — to run AI workloads on cutting-edge NVIDIA-certified hardware from leading vendors. You will work hand in hand with our Senior Site Reliability Engineers on the same customer projects. While the SRE deploys and operates the platform, you will own the software changes it requires: Kubernetes ope"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-7711707381",
+   "source": "himalayas",
+   "title": "Senior Software Engineer (Golang/Kubernetes)",
+   "company": "Mirantis",
+   "location": "Spain",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-25",
+   "url": "https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-7711707381",
+   "summary": "We are looking for a highly experienced and driven Senior Software Engineer to join our AI and container cloud infrastructure delivery team. In this role, you will design, develop, and maintain code that extends and customizes CNCF container platform components — including Kubernetes and its ecosystem — to run AI workloads on cutting-edge NVIDIA-certified hardware from leading vendors. You will work hand in hand with our Senior Site Reliability Engineers on the same customer projects. While the SRE deploys and operates the platform, you will own the software changes it requires: Kubernetes ope"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-204554469",
+   "source": "himalayas",
+   "title": "Senior Software Engineer (Golang/Kubernetes)",
+   "company": "Mirantis",
+   "location": "Bulgaria",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-26",
+   "url": "https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-204554469",
+   "summary": "We are looking for a highly experienced and driven Senior Software Engineer to join our AI and container cloud infrastructure delivery team. In this role, you will design, develop, and maintain code that extends and customizes CNCF container platform components — including Kubernetes and its ecosystem — to run AI workloads on cutting-edge NVIDIA-certified hardware from leading vendors. You will work hand in hand with our Senior Site Reliability Engineers on the same customer projects. While the SRE deploys and operates the platform, you will own the software changes it requires: Kubernetes ope"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-6459700841",
+   "source": "himalayas",
+   "title": "Senior Software Engineer (Golang/Kubernetes)",
+   "company": "Mirantis",
+   "location": "Czechia",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-25",
+   "url": "https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-6459700841",
+   "summary": "We are looking for a highly experienced and driven Senior Software Engineer to join our AI and container cloud infrastructure delivery team. In this role, you will design, develop, and maintain code that extends and customizes CNCF container platform components — including Kubernetes and its ecosystem — to run AI workloads on cutting-edge NVIDIA-certified hardware from leading vendors. You will work hand in hand with our Senior Site Reliability Engineers on the same customer projects. While the SRE deploys and operates the platform, you will own the software changes it requires: Kubernetes ope"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/netapp/jobs/senior-software-engineer-golang-distributed-kubernetes-cloud-bangalore",
+   "source": "himalayas",
+   "title": "Senior Software Engineer (Golang / Distributed / Kubernetes / Cloud) (Bangalore,",
+   "company": "NetApp",
+   "location": "India",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-29",
+   "url": "https://himalayas.app/companies/netapp/jobs/senior-software-engineer-golang-distributed-kubernetes-cloud-bangalore",
+   "summary": "Job Summary As a Senior Software Engineer you will be operating at the intersection of development and operations. Your role will involve engaging in and enhancing the lifecycle of cloud services - from design devlopment deployment, operation, and refinement. You will be responsible for maintaining these services by measuring and monitoring their availability, latency, and overall system health. You will play a crucial role in sustainably scaling systems through automation and driving changes that improve reliability and velocity. As part of your responsibilities, you will develop features for"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/gcore/jobs/software-engineer-golang-1781781167",
+   "source": "himalayas",
+   "title": "Software Engineer (Golang)",
+   "company": "Gcore",
+   "location": "Cyprus, Poland, Serbia",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-22",
+   "url": "https://himalayas.app/companies/gcore/jobs/software-engineer-golang-1781781167",
+   "summary": "About the product: Our company specializes in building cutting-edge Managed DNS infrastructure solutions that ensure high availability, reliability, and security. We focus on delivering robust DNS services, including authoritative DNS servers, DNS APIs, DNSSEC, and DNS failover mechanisms, seamlessly integrated with our advanced Traffic Management System. Our goal is to provide scalable and efficient DNS solutions that empower businesses to manage their traffic with ease and confidence. What You Will Do: As a Software Engineer, you'll collaborate with a dynamic team focused on innovation and e"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-7079261164",
+   "source": "himalayas",
+   "title": "Senior Software Engineer (Golang/Kubernetes)",
+   "company": "Mirantis",
+   "location": "Poland",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-21",
+   "url": "https://himalayas.app/companies/mirantis/jobs/senior-software-engineer-golang-kubernetes-7079261164",
+   "summary": "We are looking for a highly experienced and driven Senior Software Engineer to join our AI and container cloud infrastructure delivery team. In this role, you will design, develop, and maintain code that extends and customizes CNCF container platform components — including Kubernetes and its ecosystem — to run AI workloads on cutting-edge NVIDIA-certified hardware from leading vendors. You will work hand in hand with our Senior Site Reliability Engineers on the same customer projects. While the SRE deploys and operates the platform, you will own the software changes it requires: Kubernetes ope"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/rapid7/jobs/staff-software-engineer-golang",
+   "source": "himalayas",
+   "title": "Staff Software Engineer - Golang",
+   "company": "Rapid7",
    "location": "United States",
    "format": "remote",
    "experience": "",
    "salary": "",
-   "published": "2026-12-13",
-   "url": "https://himalayas.app/companies/nvidia/jobs/senior-distributed-software-engineer-golang-dgx-cloud",
-   "summary": "NVIDIA is seeking a Senior Software Engineer to help us develop distributed storage services for AI/ML. In this role you will work closely with the broader NVIDIA team to design and build a reliable, scalable, and efficient storage-as-a-service tailored to AI applications that can be deployed anywhere and scale without limitations. This service supports the whole NVIDIA critical business from graphics drivers to autonomous vehicles to deep learning frameworks. To achieve this goal, we are looking for an engineer with a deep understanding of distributed systems, outstanding design skills, and a"
-  },
-  {
-   "id": "jobicy:168721",
-   "source": "jobicy",
-   "title": "Principal Software Engineer - Remote Vehicle Assistance",
-   "company": "Motional",
-   "location": "Singapore",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-13",
-   "url": "https://jobicy.com/jobs/168721-principal-software-engineer-remote-vehicle-assistance",
-   "summary": "We're looking for a Principal Software Engineer to own the reliability and performance architecture of Motional 's Remote Vehicle Assistance platform. In this role, you will raise the reliability and performance of RVA software by leading deep technical analysis, setting how quality is measured, and turning those insights into architectural and engineering improvements. You will leverage simulation and advanced analytics to identify potential issues, proactively solve complex architectural problems, and contribute directly to the development of highly reliable software components and infrastru"
-  },
-  {
-   "id": "jobicy:161658",
-   "source": "jobicy",
-   "title": "Senior Software Engineer - Golang",
-   "company": "Nearform",
-   "location": "UK",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-13",
-   "url": "https://jobicy.com/jobs/161658-senior-software-engineer-golang-2",
-   "summary": "This is a permanent full-time remote opportunity f or those based in the UK. About Nearform Nearform is an independent team of data & AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these ways, we partner with ambitious enterprises to deliver enduring impact. Our deep expertise in solving the world’s most complex digital problems, along with our collaborative, people-first approach, enables enterprises to build breakthrough"
-  },
-  {
-   "id": "jobicy:150365",
-   "source": "jobicy",
-   "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
-   "company": "Canonical",
-   "location": "APAC",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-13",
-   "url": "https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers",
-   "summary": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locatio"
-  },
-  {
-   "id": "jobicy:150360",
-   "source": "jobicy",
-   "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
-   "company": "Canonical",
-   "location": "APAC, LATAM, Canada, China, USA",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-13",
-   "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
-   "summary": "Software has moved to play a central role in network technology. From outstanding routing implementations like Bird and FRR to overlay networking technology such as OVN/OVS and Cilium, from kernel with SwitchDev to userspace with DPDK, from P4 to OpenFlow, the relationship between network innovation and software continues to deepen. We are building teams to bring the very best open source networking software to market in a well integrated and opinionated stack that brings the latest hyperscaler innovation to end users and enterprise customers. We work with networking silicon providers to optim"
+   "published": "2026-11-20",
+   "url": "https://himalayas.app/companies/rapid7/jobs/staff-software-engineer-golang",
+   "summary": "Rapid7 is seeking a Staff Software Engineer, AI-SOC to own the control plane and API server that expose our autonomous investigation platform to more than 10,000 customers. This role is for an engineer who loves building reliable, secure, multi-tenant services and wants to make every surface, including the UI, public APIs, MCP server, and copilots, fast, safe, and easy to build on. About the Team The AI-SOC engineering team sits within Rapid7 's Detection & Response organization and builds the autonomous investigation platform powering our MDR service. Operating at the intersection of managed "
   }
  ]
 }
