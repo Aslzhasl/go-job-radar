@@ -1,27 +1,27 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797343740332d5877d7b17f08c34008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17974105036017187a6189364bcba007\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797343740810d656db5d44cb6a0e006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797410504227e1cd577070e2e0fc003\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
    "found": 15,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Djinni",
    "ok": true,
    "found": 18,
-   "new": 0
+   "new": 1
   },
   {
    "source": "We Work Remotely",
@@ -44,8 +44,8 @@
   {
    "source": "GitHub Careers",
    "ok": true,
-   "found": 47,
-   "new": 0
+   "found": 48,
+   "new": 2
   },
   {
    "source": "Himalayas",
@@ -56,8 +56,8 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 8,
-   "new": 1
+   "found": 7,
+   "new": 0
   },
   {
    "source": "Tabby (сайт)",
@@ -102,20 +102,59 @@
    "new": 0
   }
  ],
- "count": 1,
+ "count": 4,
  "vacancies": [
   {
-   "id": "jobicy:162099",
-   "source": "jobicy",
-   "title": "Technical Lead - Golang",
-   "company": "Nearform",
-   "location": "UK",
-   "format": "remote",
+   "id": "habr:https://career.habr.com/vacancies/1000169341",
+   "source": "habr",
+   "title": "Требуется «Разработчик Golang (Москва, гибрид)» (Москва)",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-16",
+   "url": "https://career.habr.com/vacancies/1000169341",
+   "summary": "Компания «Bell Integrator» ищет хорошего специалиста на вакансию «Разработчик Golang (Москва, гибрид)». Москва (Россия). Полный рабочий день. Требуемые навыки: #middle, #Golang, #ApacheKafka."
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/862673-senior-backend-engineer-go-staff-engineer-ai-/",
+   "source": "djinni",
+   "title": "Senior Backend Engineer (Go) / Staff Engineer — AI Infrastructure Agentic Systems",
+   "company": "",
+   "location": "",
+   "format": "",
    "experience": "",
    "salary": "",
    "published": "2026-12-15",
-   "url": "https://jobicy.com/jobs/162099-technical-lead-golang",
-   "summary": "This is a permanent, full-time remote opportunity open to candidates based in the UK. While the role is primarily remote, occasional travel to client sites across the UK may be required to attend meetings, workshops and other project-related activities. About Nearform Nearform is an independent team of data & AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these ways, we partner with ambitious enterprises to deliver endurin"
+   "url": "https://djinni.co/jobs/862673-senior-backend-engineer-go-staff-engineer-ai-/",
+   "summary": "We are looking for an experienced hands-on engineer with deep technical expertise, strong analytical thinking, and a Senior/Staff-level engineering mindset. This is a technically demanding role requiring advanced software engineering skills, architectural maturity, and the ability to solve complex engineering problems independently. Confident spoken English (C1) is essential for this position. Engagement Fully remote Freelance / B2B contract Full-time, 40 hours per week Initial 3-month contract with possible long-term extension CET/CEST business hours Start: ASAP Competitive hourly rate About "
+  },
+  {
+   "id": "github:9648",
+   "source": "github-careers",
+   "title": "Software Engineer II, Copilot Models Inference",
+   "company": "GitHub",
+   "location": "United States",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-15",
+   "url": "https://githubinc.jibeapply.com/jobs/9648?lang=en-us",
+   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the For"
+  },
+  {
+   "id": "github:9615",
+   "source": "github-careers",
+   "title": "Software Engineer I, Managed Identity",
+   "company": "GitHub",
+   "location": "United States",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-15",
+   "url": "https://githubinc.jibeapply.com/jobs/9615?lang=en-us",
+   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview GitHub’s Managed Identity team builds the services that help people and applications securely access GitHub. Our work supports authentication, authorization, GitHub Apps, Enterprise user management, and"
   }
  ]
 }

@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-16",
+ "sources": [
+  {
+   "source": "hh.kz (Казахстан)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17974105036017187a6189364bcba007\"}"
+  },
+  {
+   "source": "hh (удалённо, любая страна)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797410504227e1cd577070e2e0fc003\"}"
+  },
+  {
+   "source": "Habr Career",
+   "ok": true,
+   "found": 15,
+   "new": 1
+  },
+  {
+   "source": "Djinni",
+   "ok": true,
+   "found": 18,
+   "new": 1
+  },
+  {
+   "source": "We Work Remotely",
+   "ok": true,
+   "found": 1,
+   "new": 0
+  },
+  {
+   "source": "Remotive",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RemoteOK",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "GitHub Careers",
+   "ok": true,
+   "found": 48,
+   "new": 2
+  },
+  {
+   "source": "Himalayas",
+   "ok": true,
+   "found": 20,
+   "new": 0
+  },
+  {
+   "source": "Jobicy",
+   "ok": true,
+   "found": 7,
+   "new": 0
+  },
+  {
+   "source": "Tabby (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "XM (сайт)",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "Gcore (сайт)",
+   "ok": true,
+   "found": 3,
+   "new": 0
+  },
+  {
+   "source": "JustMarkets (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RubyLabs (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Woven by Toyota (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Canonical (сайт)",
+   "ok": true,
+   "found": 31,
+   "new": 0
+  }
+ ],
+ "count": 4,
+ "vacancies": [
+  {
+   "id": "habr:https://career.habr.com/vacancies/1000169341",
+   "source": "habr",
+   "title": "Требуется «Разработчик Golang (Москва, гибрид)» (Москва)",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-16",
+   "url": "https://career.habr.com/vacancies/1000169341",
+   "summary": "Компания «Bell Integrator» ищет хорошего специалиста на вакансию «Разработчик Golang (Москва, гибрид)». Москва (Россия). Полный рабочий день. Требуемые навыки: #middle, #Golang, #ApacheKafka."
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/862673-senior-backend-engineer-go-staff-engineer-ai-/",
+   "source": "djinni",
+   "title": "Senior Backend Engineer (Go) / Staff Engineer — AI Infrastructure Agentic Systems",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-15",
+   "url": "https://djinni.co/jobs/862673-senior-backend-engineer-go-staff-engineer-ai-/",
+   "summary": "We are looking for an experienced hands-on engineer with deep technical expertise, strong analytical thinking, and a Senior/Staff-level engineering mindset. This is a technically demanding role requiring advanced software engineering skills, architectural maturity, and the ability to solve complex engineering problems independently. Confident spoken English (C1) is essential for this position. Engagement Fully remote Freelance / B2B contract Full-time, 40 hours per week Initial 3-month contract with possible long-term extension CET/CEST business hours Start: ASAP Competitive hourly rate About "
+  },
+  {
+   "id": "github:9648",
+   "source": "github-careers",
+   "title": "Software Engineer II, Copilot Models Inference",
+   "company": "GitHub",
+   "location": "United States",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-15",
+   "url": "https://githubinc.jibeapply.com/jobs/9648?lang=en-us",
+   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the For"
+  },
+  {
+   "id": "github:9615",
+   "source": "github-careers",
+   "title": "Software Engineer I, Managed Identity",
+   "company": "GitHub",
+   "location": "United States",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-15",
+   "url": "https://githubinc.jibeapply.com/jobs/9615?lang=en-us",
+   "summary": "About GitHub GitHub is the world’s leading platform for agentic software development — powered by Copilot to build, scale, and deliver secure software. Over 180 million developers, including more than 90% of the Fortune 100 companies, use GitHub to collaborate, and more than 77,000 organisations have adopted GitHub Copilot. Locations In this role you can work from Remote, United States Overview GitHub’s Managed Identity team builds the services that help people and applications securely access GitHub. Our work supports authentication, authorization, GitHub Apps, Enterprise user management, and"
+  }
+ ]
+}
