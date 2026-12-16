@@ -4,24 +4,24 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17974105036017187a6189364bcba007\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17974555940433be430d6f0bb65b7000\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797410504227e1cd577070e2e0fc003\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17974555945246b14ad4435b4e4a5005\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
-   "found": 15,
-   "new": 1
+   "found": 14,
+   "new": 0
   },
   {
    "source": "Djinni",
    "ok": true,
    "found": 18,
-   "new": 1
+   "new": 0
   },
   {
    "source": "We Work Remotely",
@@ -44,8 +44,8 @@
   {
    "source": "GitHub Careers",
    "ok": true,
-   "found": 48,
-   "new": 2
+   "found": 47,
+   "new": 0
   },
   {
    "source": "Himalayas",
