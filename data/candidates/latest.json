@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797487539728df6efadb10ba03ac006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797513949797a6dbda2ebeb42ba1004\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17974875403153263fc7e61ac1558002\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797513950545423a262879ea725d006\"}"
   },
   {
    "source": "Habr Career",
@@ -20,8 +20,8 @@
   {
    "source": "Djinni",
    "ok": true,
-   "found": 17,
-   "new": 0
+   "found": 19,
+   "new": 2
   },
   {
    "source": "We Work Remotely",
@@ -44,7 +44,7 @@
   {
    "source": "GitHub Careers",
    "ok": true,
-   "found": 47,
+   "found": 46,
    "new": 0
   },
   {
@@ -102,6 +102,33 @@
    "new": 0
   }
  ],
- "count": 0,
- "vacancies": []
+ "count": 2,
+ "vacancies": [
+  {
+   "id": "djinni:https://djinni.co/jobs/862871-senior-golang-c-developer/",
+   "source": "djinni",
+   "title": "Senior Golang/C++ Developer",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-17",
+   "url": "https://djinni.co/jobs/862871-senior-golang-c-developer/",
+   "summary": "Project Description: Our Client is one of the leading manufactures of dental and oral health products. As part of Company strategic evolution, we participate in development of new cloud platform which combines high quality of current intellectual property Company has, with power of Cloud technologies. As part of team you will have unique chance to increase quality of dental services all over the world and work with professionals from all over the world on high loaded demanded system Responsibilities: - Development of new components of system - Active participation in architecture of backend - "
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/862868-senior-golang-c-developer/",
+   "source": "djinni",
+   "title": "Senior Golang/C++ Developer",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-17",
+   "url": "https://djinni.co/jobs/862868-senior-golang-c-developer/",
+   "summary": "Our Client is one of the leading manufactures of dental and oral health products. As part of Company strategic evolution, we participate in development of new cloud platform which combines high quality of current intellectual property Company has, with power of Cloud technologies. As part of team you will have unique chance to increase quality of dental services all over the world and work with professionals from all over the world on high loaded demanded system Responsibilities: - Development of new components of system - Active participation in architecture of backend - Participation in code"
+  }
+ ]
 }
