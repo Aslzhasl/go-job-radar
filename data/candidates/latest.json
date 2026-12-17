@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797513949797a6dbda2ebeb42ba1004\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179754566132071fd168726f846f9000\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797513950545423a262879ea725d006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797545661865ae7674acb06aadef002\"}"
   },
   {
    "source": "Habr Career",
@@ -21,7 +21,7 @@
    "source": "Djinni",
    "ok": true,
    "found": 19,
-   "new": 2
+   "new": 1
   },
   {
    "source": "We Work Remotely",
@@ -43,9 +43,8 @@
   },
   {
    "source": "GitHub Careers",
-   "ok": true,
-   "found": 46,
-   "new": 0
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "Himalayas",
@@ -102,7 +101,7 @@
    "new": 0
   }
  ],
- "count": 2,
+ "count": 3,
  "vacancies": [
   {
    "id": "djinni:https://djinni.co/jobs/862871-senior-golang-c-developer/",
@@ -129,6 +128,19 @@
    "published": "2026-12-17",
    "url": "https://djinni.co/jobs/862868-senior-golang-c-developer/",
    "summary": "Our Client is one of the leading manufactures of dental and oral health products. As part of Company strategic evolution, we participate in development of new cloud platform which combines high quality of current intellectual property Company has, with power of Cloud technologies. As part of team you will have unique chance to increase quality of dental services all over the world and work with professionals from all over the world on high loaded demanded system Responsibilities: - Development of new components of system - Active participation in architecture of backend - Participation in code"
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/844885-go-developer-middle/",
+   "source": "djinni",
+   "title": "Go Developer (Middle)",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-17",
+   "url": "https://djinni.co/jobs/844885-go-developer-middle/",
+   "summary": "Go Developer (Middle) Salary range: $500 – $1500 Location: Ukraine (Remote) Employment type: Full-time Experience: 1+ year A small, high-performing team is looking for a Middle Go Developer to support an experienced Senior Developer. Our project is growing, and the workload is increasing, so we are seeking a reliable specialist ready to dive into backend service development, write clean code, and grow alongside the team. What you will be doing: Developing and supporting microservices in Go Designing and optimizing REST APIs / gRPC Participating in architectural discussions with the Senior Engi"
   }
  ]
 }
