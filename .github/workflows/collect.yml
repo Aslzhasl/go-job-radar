@@ -6,6 +6,11 @@ on:
     # seen.json keeps each vacancy to a single appearance.
     - cron: "17 */6 * * *"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only print what would be collected; write and commit nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -24,7 +29,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: python collect.py
+        env:
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
       - name: Commit results
+        if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "go-job-radar bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
