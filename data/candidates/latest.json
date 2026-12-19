@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797683402717c93e9813d2236894003\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179771570238372fc21283ae872d6001\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17976834032248a7c2a691ec25ad4005\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179771570297541f05c6cbfb93308008\"}"
   },
   {
    "source": "Habr Career",
@@ -51,12 +51,12 @@
    "source": "Himalayas",
    "ok": true,
    "found": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 7,
+   "found": 8,
    "new": 1
   },
   {
@@ -102,7 +102,7 @@
    "new": 0
   }
  ],
- "count": 1,
+ "count": 3,
  "vacancies": [
   {
    "id": "jobicy:163175",
@@ -116,6 +116,32 @@
    "published": "2026-12-19",
    "url": "https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators",
    "summary": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally and as the leading contributor to the vibrant and fast-growing PostgreSQL community, EDB supports major government organizations, financial services, media and information technology companies. EDB’s data-driven solutions enable customers to modernize lega"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/wex/jobs/mid-level-golang-developer",
+   "source": "himalayas",
+   "title": "Mid Level Golang Developer",
+   "company": "wex",
+   "location": "Brazil",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-19",
+   "url": "https://himalayas.app/companies/wex/jobs/mid-level-golang-developer",
+   "summary": "About the Team/Role At WEX, we are a leading and growing global provider of payment processing, information management, and fleet card payment solutions. We hire people who share our passion for continuous innovation and client service that is unparalleled in the industry, thriving in a dynamic, compassionate, and “Great Place To Work”-Certified environment. As a Software Engineer on the Transact Global (TAG) team at WEX, you will be part of an agile team building and scaling an open-loop payment processing platform from the ground up. Built primarily with Go, MongoDB, and Terraform, TAG is cl"
+  },
+  {
+   "id": "jobicy:170027",
+   "source": "jobicy",
+   "title": "Senior Backend Software Engineer | GPS",
+   "company": "Wellhub",
+   "location": "Brazil",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-19",
+   "url": "https://jobicy.com/jobs/170027-senior-backend-software-engineer-gps",
+   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re on a mission to make every company a wellness company. We believe work should be fulfilling, inspiring, and balanced. Here, you’ll find a team that values wellbeing, collaboration, and different perspectives, where passio"
   }
  ]
 }
