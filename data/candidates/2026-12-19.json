@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17976580241535bc1a34d7c576105002\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797683402717c93e9813d2236894003\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179765802449716b55d4e4006ce17007\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17976834032248a7c2a691ec25ad4005\"}"
   },
   {
    "source": "Habr Career",
@@ -56,8 +56,8 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 6,
-   "new": 0
+   "found": 7,
+   "new": 1
   },
   {
    "source": "Tabby (сайт)",
@@ -102,6 +102,20 @@
    "new": 0
   }
  ],
- "count": 0,
- "vacancies": []
+ "count": 1,
+ "vacancies": [
+  {
+   "id": "jobicy:163175",
+   "source": "jobicy",
+   "title": "Platform Engineer-Kubernetes Operators",
+   "company": "EDB",
+   "location": "USA",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-19",
+   "url": "https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators",
+   "summary": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world. Serving more than 1,500 customers globally and as the leading contributor to the vibrant and fast-growing PostgreSQL community, EDB supports major government organizations, financial services, media and information technology companies. EDB’s data-driven solutions enable customers to modernize lega"
+  }
+ ]
 }
