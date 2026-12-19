@@ -1,15 +1,15 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179763180235079e41d58b6731b16006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17976580241535bc1a34d7c576105002\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17976318030437131172040e66577001\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179765802449716b55d4e4006ce17007\"}"
   },
   {
    "source": "Habr Career",
@@ -38,13 +38,14 @@
   {
    "source": "RemoteOK",
    "ok": true,
-   "found": 5,
+   "found": 3,
    "new": 0
   },
   {
    "source": "GitHub Careers",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "found": 0,
+   "new": 0
   },
   {
    "source": "Himalayas",
@@ -56,7 +57,7 @@
    "source": "Jobicy",
    "ok": true,
    "found": 6,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Tabby (сайт)",
@@ -101,46 +102,6 @@
    "new": 0
   }
  ],
- "count": 3,
- "vacancies": [
-  {
-   "id": "himalayas:https://himalayas.app/companies/canonical/jobs/lead-golang-software-engineer-commercial-systems",
-   "source": "himalayas",
-   "title": "Lead Golang Software Engineer, Commercial Systems",
-   "company": "Canonical",
-   "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Bur",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-18",
-   "url": "https://himalayas.app/companies/canonical/jobs/lead-golang-software-engineer-commercial-systems",
-   "summary": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in more than 80 countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting lo"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/arangodb/jobs/golang-kubernetes-engineer",
-   "source": "himalayas",
-   "title": "Golang/Kubernetes Engineer",
-   "company": "ArangoDB",
-   "location": "United States",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-18",
-   "url": "https://himalayas.app/companies/arangodb/jobs/golang-kubernetes-engineer",
-   "summary": "Golang/Kubernetes Engineer About Arango: Arango delivers a unified, natively multimodel contextual data platform that powers AI agents, assistants, and applications with the unified, current, and trusted business context needed to reason, decide, and act at scale. The Arango Contextual Data Platform connects fragmented enterprise data with LLMs, copilots, and AI agents through a simplified architecture delivered out of the box. By combining graph, vector, document, key-value, and search capabilities in a single platform, Arango eliminates the complex stacks many organizations build to operatio"
-  },
-  {
-   "id": "jobicy:169772",
-   "source": "jobicy",
-   "title": "Software Engineer (Contract)",
-   "company": "Civis Analytics",
-   "location": "USA",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-18",
-   "url": "https://jobicy.com/jobs/169772-software-engineer-contract",
-   "summary": "Please note that candidates must currently live in the following states: DC, Florida, Illinois, Maryland, Michigan, North Carolina, New York, Pennsylvania, Texas, Vermont. Virginia Civis is hiring a Software Engineer (Contract) to build and ship high-quality software across the full stack in service of our clients' most important missions. This is a 6-month contract role for an early-career engineer who is ready to work across the stack. React on the front end, Python/Ruby/Node on the back end, and SQL alongside a team of engineers, designers, and product managers who care deeply about what th"
-  }
- ]
+ "count": 0,
+ "vacancies": []
 }
