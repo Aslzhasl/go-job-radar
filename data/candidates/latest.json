@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797900474077f6be30ed322a85c8004\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797949185741aa27052553bae2e5001\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797900474608705b9841b37e080d001\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17979491864319ee69a05f3bcf683006\"}"
   },
   {
    "source": "Habr Career",
@@ -21,7 +21,7 @@
    "source": "Djinni",
    "ok": true,
    "found": 17,
-   "new": 0
+   "new": 1
   },
   {
    "source": "We Work Remotely",
@@ -56,7 +56,7 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 5,
+   "found": 4,
    "new": 0
   },
   {
@@ -75,7 +75,7 @@
    "source": "Gcore (сайт)",
    "ok": true,
    "found": 3,
-   "new": 0
+   "new": 1
   },
   {
    "source": "JustMarkets (сайт)",
@@ -102,6 +102,33 @@
    "new": 0
   }
  ],
- "count": 0,
- "vacancies": []
+ "count": 2,
+ "vacancies": [
+  {
+   "id": "djinni:https://djinni.co/jobs/863336-senior-go-developer/",
+   "source": "djinni",
+   "title": "Senior Go Developer",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-22",
+   "url": "https://djinni.co/jobs/863336-senior-go-developer/",
+   "summary": "A rapidly growing B2B SaaS company developing an enterprise cloud financial management and infrastructure optimization platform is looking for a Senior Go Developer. The platform is built on AWS and integrates with multiple major cloud providers to help large organizations optimize infrastructure costs and improve cloud efficiency. You will join a small, product-oriented engineering team and take long-term ownership of backend development, from architecture and implementation to production scaling. Requirements: Strong commercial experience developing production backend systems and APIs using "
+  },
+  {
+   "id": "sr-Gcore:744000168527710",
+   "source": "sr-Gcore",
+   "title": "Software Engineer (Networking and DDoS Protection)",
+   "company": "Gcore",
+   "location": "Cyprus, Serbia, Georgia, pl (remote)",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-22",
+   "url": "https://jobs.smartrecruiters.com/Gcore/744000168527710",
+   "summary": ""
+  }
+ ]
 }
