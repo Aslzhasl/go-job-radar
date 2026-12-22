@@ -1,21 +1,21 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797867919808b69491837dd593be003\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797900474077f6be30ed322a85c8004\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17978679205111c4c7bc9525074dc004\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797900474608705b9841b37e080d001\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
    "found": 15,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Djinni",
@@ -102,20 +102,6 @@
    "new": 0
   }
  ],
- "count": 1,
- "vacancies": [
-  {
-   "id": "habr:https://career.habr.com/vacancies/1000171149",
-   "source": "habr",
-   "title": "Требуется «Senior Golang developer» (Москва)",
-   "company": "",
-   "location": "",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-21",
-   "url": "https://career.habr.com/vacancies/1000171149",
-   "summary": "Компания «Открытая мобильная платформа» ищет хорошего специалиста на вакансию «Senior Golang developer». Москва (Россия). Полный рабочий день. Можно удалённо. Требуемые навыки: #senior, #Golang, #PostgreSQL."
-  }
- ]
+ "count": 0,
+ "vacancies": []
 }
