@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797949185741aa27052553bae2e5001\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797981460548c767868f5aa954d9008\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17979491864319ee69a05f3bcf683006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179798146125613e3a534767af49b008\"}"
   },
   {
    "source": "Habr Career",
@@ -21,7 +21,7 @@
    "source": "Djinni",
    "ok": true,
    "found": 17,
-   "new": 1
+   "new": 0
   },
   {
    "source": "We Work Remotely",
@@ -56,7 +56,7 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 4,
+   "found": 3,
    "new": 0
   },
   {
@@ -75,7 +75,7 @@
    "source": "Gcore (сайт)",
    "ok": true,
    "found": 3,
-   "new": 1
+   "new": 0
   },
   {
    "source": "JustMarkets (сайт)",
