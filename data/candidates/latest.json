@@ -1,15 +1,15 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1797981460548c767868f5aa954d9008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798006484125d9d97002236dff8a001\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179798146125613e3a534767af49b008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798006484632fbc8769170a0ff0b007\"}"
   },
   {
    "source": "Habr Career",
@@ -56,8 +56,8 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 3,
-   "new": 0
+   "found": 4,
+   "new": 1
   },
   {
    "source": "Tabby (сайт)",
@@ -102,33 +102,20 @@
    "new": 0
   }
  ],
- "count": 2,
+ "count": 1,
  "vacancies": [
   {
-   "id": "djinni:https://djinni.co/jobs/863336-senior-go-developer/",
-   "source": "djinni",
-   "title": "Senior Go Developer",
-   "company": "",
-   "location": "",
-   "format": "",
+   "id": "jobicy:170519",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Kong Identity",
+   "company": "Kong Inc.",
+   "location": "Canada",
+   "format": "remote",
    "experience": "",
    "salary": "",
-   "published": "2026-12-22",
-   "url": "https://djinni.co/jobs/863336-senior-go-developer/",
-   "summary": "A rapidly growing B2B SaaS company developing an enterprise cloud financial management and infrastructure optimization platform is looking for a Senior Go Developer. The platform is built on AWS and integrates with multiple major cloud providers to help large organizations optimize infrastructure costs and improve cloud efficiency. You will join a small, product-oriented engineering team and take long-term ownership of backend development, from architecture and implementation to production scaling. Requirements: Strong commercial experience developing production backend systems and APIs using "
-  },
-  {
-   "id": "sr-Gcore:744000168527710",
-   "source": "sr-Gcore",
-   "title": "Software Engineer (Networking and DDoS Protection)",
-   "company": "Gcore",
-   "location": "Cyprus, Serbia, Georgia, pl (remote)",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-22",
-   "url": "https://jobs.smartrecruiters.com/Gcore/744000168527710",
-   "summary": ""
+   "published": "2026-12-23",
+   "url": "https://jobicy.com/jobs/170519-senior-software-engineer-kong-identity",
+   "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do work that matters, and help build what comes next for technology, we'd love to meet you. About the Kong Identity Team: Kong Identity is the identity layer for everything that calls through Kong: APIs, event streams, LLMs, and MCP servers. We run a multi-"
   }
  ]
 }
