@@ -1,15 +1,15 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798067573101bfe7dad63de40eba006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17980933394436a8ae8252338e513001\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798067573742e6c4029c90e84e30000\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798093339895527b19f3edb1421c005\"}"
   },
   {
    "source": "Habr Career",
@@ -20,7 +20,7 @@
   {
    "source": "Djinni",
    "ok": true,
-   "found": 16,
+   "found": 15,
    "new": 0
   },
   {
@@ -51,7 +51,7 @@
    "source": "Himalayas",
    "ok": true,
    "found": 20,
-   "new": 0
+   "new": 2
   },
   {
    "source": "Jobicy",
@@ -105,30 +105,30 @@
  "count": 2,
  "vacancies": [
   {
-   "id": "jobicy:170519",
-   "source": "jobicy",
-   "title": "Senior Software Engineer, Kong Identity",
-   "company": "Kong Inc.",
-   "location": "Canada",
+   "id": "himalayas:https://himalayas.app/companies/neklo-llc/jobs/senior-golang-engineer-kubernetes-operators-crds",
+   "source": "himalayas",
+   "title": "Senior Golang Engineer: Kubernetes Operators / CRDs",
+   "company": "NEKLO LLC",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se",
    "format": "remote",
    "experience": "",
    "salary": "",
-   "published": "2026-12-23",
-   "url": "https://jobicy.com/jobs/170519-senior-software-engineer-kong-identity",
-   "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do work that matters, and help build what comes next for technology, we'd love to meet you. About the Kong Identity Team: Kong Identity is the identity layer for everything that calls through Kong: APIs, event streams, LLMs, and MCP servers. We run a multi-"
+   "published": "2026-12-16",
+   "url": "https://himalayas.app/companies/neklo-llc/jobs/senior-golang-engineer-kubernetes-operators-crds",
+   "summary": "Neklo is a software development company that provides full-cycle software engineering. We deliver innovative custom application development services, mobile app development services, high-load ecommerce solutions, as well as website testing and support to businesses and enterprises all over the globe. We are looking for an experienced Freelance Senior Golang Engineer for a challenging project in the cloud-native environment. Important: This is a hands-on software engineering role, not a traditional DevOps or Infrastructure Engineering position. Strong Go development skills and proven Kubernete"
   },
   {
-   "id": "jobicy:170813",
-   "source": "jobicy",
-   "title": "Senior Software Engineer, Developer Platform",
-   "company": "Chainguard",
-   "location": "Canada, USA",
+   "id": "himalayas:https://himalayas.app/companies/block-labs/jobs/senior-backend-engineer-go-7610157949",
+   "source": "himalayas",
+   "title": "Senior Backend Engineer (Go)",
+   "company": "Block Labs",
+   "location": "Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Greece, Ireland, Italy, Kosovo, Malta, Montenegro, Portugal, Romania, Serbia, Spain",
    "format": "remote",
    "experience": "",
    "salary": "",
-   "published": "2026-12-23",
-   "url": "https://jobicy.com/jobs/170813-senior-software-engineer-developer-platform",
-   "summary": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprises and global industry leaders, including Anduril, Canva, Fortinet, Hewlett Packard Enterprise, OpenAI, Snap Inc., and Snowflake. Chainguard is venture-backed by leading investors, including Amplify, IVP, Kleiner Perkins, Lightspeed Venture Partners, Mantis VC, Redpoint Ventures, Sequoia Capital, and"
+   "published": "2026-11-30",
+   "url": "https://himalayas.app/companies/block-labs/jobs/senior-backend-engineer-go-7610157949",
+   "summary": "About Block Labs Block Labs is a premier technology studio operating at the bleeding edge of Web3, Artificial Intelligence, and iGaming . We don't just ship features; we engineer high-scale, production-grade platforms that power the next generation of digital products. We are a collective of senior engineers, product strategists, and builders who refuse to compromise on architecture. Whether we are designing autonomous multi-agent AI systems, building decentralized financial infrastructure, or architecting high-frequency iGaming platforms, our standard is excellence. We move fast, but we build"
   }
  ]
 }

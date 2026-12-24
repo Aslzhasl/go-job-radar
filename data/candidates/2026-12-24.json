@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-24",
+ "sources": [
+  {
+   "source": "hh.kz (Казахстан)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17980933394436a8ae8252338e513001\"}"
+  },
+  {
+   "source": "hh (удалённо, любая страна)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798093339895527b19f3edb1421c005\"}"
+  },
+  {
+   "source": "Habr Career",
+   "ok": true,
+   "found": 15,
+   "new": 0
+  },
+  {
+   "source": "Djinni",
+   "ok": true,
+   "found": 15,
+   "new": 0
+  },
+  {
+   "source": "We Work Remotely",
+   "ok": true,
+   "found": 1,
+   "new": 0
+  },
+  {
+   "source": "Remotive",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RemoteOK",
+   "ok": true,
+   "found": 3,
+   "new": 0
+  },
+  {
+   "source": "GitHub Careers",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Himalayas",
+   "ok": true,
+   "found": 20,
+   "new": 2
+  },
+  {
+   "source": "Jobicy",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "Tabby (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "XM (сайт)",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "Gcore (сайт)",
+   "ok": true,
+   "found": 3,
+   "new": 0
+  },
+  {
+   "source": "JustMarkets (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RubyLabs (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Woven by Toyota (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Canonical (сайт)",
+   "ok": true,
+   "found": 31,
+   "new": 0
+  }
+ ],
+ "count": 2,
+ "vacancies": [
+  {
+   "id": "himalayas:https://himalayas.app/companies/neklo-llc/jobs/senior-golang-engineer-kubernetes-operators-crds",
+   "source": "himalayas",
+   "title": "Senior Golang Engineer: Kubernetes Operators / CRDs",
+   "company": "NEKLO LLC",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-16",
+   "url": "https://himalayas.app/companies/neklo-llc/jobs/senior-golang-engineer-kubernetes-operators-crds",
+   "summary": "Neklo is a software development company that provides full-cycle software engineering. We deliver innovative custom application development services, mobile app development services, high-load ecommerce solutions, as well as website testing and support to businesses and enterprises all over the globe. We are looking for an experienced Freelance Senior Golang Engineer for a challenging project in the cloud-native environment. Important: This is a hands-on software engineering role, not a traditional DevOps or Infrastructure Engineering position. Strong Go development skills and proven Kubernete"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/block-labs/jobs/senior-backend-engineer-go-7610157949",
+   "source": "himalayas",
+   "title": "Senior Backend Engineer (Go)",
+   "company": "Block Labs",
+   "location": "Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Greece, Ireland, Italy, Kosovo, Malta, Montenegro, Portugal, Romania, Serbia, Spain",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-11-30",
+   "url": "https://himalayas.app/companies/block-labs/jobs/senior-backend-engineer-go-7610157949",
+   "summary": "About Block Labs Block Labs is a premier technology studio operating at the bleeding edge of Web3, Artificial Intelligence, and iGaming . We don't just ship features; we engineer high-scale, production-grade platforms that power the next generation of digital products. We are a collective of senior engineers, product strategists, and builders who refuse to compromise on architecture. Whether we are designing autonomous multi-agent AI systems, building decentralized financial infrastructure, or architecting high-frequency iGaming platforms, our standard is excellence. We move fast, but we build"
+  }
+ ]
+}
