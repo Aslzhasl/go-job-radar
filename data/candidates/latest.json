@@ -1,27 +1,27 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17981385201387f6fc7d2107cff33007\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179817986389135f1d7619e425462000\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798138520706b71545a8eb4e0b50002\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17981798644026eacfa5b837ddeb9006\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
    "found": 16,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Djinni",
    "ok": true,
    "found": 18,
-   "new": 3
+   "new": 0
   },
   {
    "source": "We Work Remotely",
@@ -102,85 +102,6 @@
    "new": 0
   }
  ],
- "count": 6,
- "vacancies": [
-  {
-   "id": "himalayas:https://himalayas.app/companies/neklo-llc/jobs/senior-golang-engineer-kubernetes-operators-crds",
-   "source": "himalayas",
-   "title": "Senior Golang Engineer: Kubernetes Operators / CRDs",
-   "company": "NEKLO LLC",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy Se",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-16",
-   "url": "https://himalayas.app/companies/neklo-llc/jobs/senior-golang-engineer-kubernetes-operators-crds",
-   "summary": "Neklo is a software development company that provides full-cycle software engineering. We deliver innovative custom application development services, mobile app development services, high-load ecommerce solutions, as well as website testing and support to businesses and enterprises all over the globe. We are looking for an experienced Freelance Senior Golang Engineer for a challenging project in the cloud-native environment. Important: This is a hands-on software engineering role, not a traditional DevOps or Infrastructure Engineering position. Strong Go development skills and proven Kubernete"
-  },
-  {
-   "id": "himalayas:https://himalayas.app/companies/block-labs/jobs/senior-backend-engineer-go-7610157949",
-   "source": "himalayas",
-   "title": "Senior Backend Engineer (Go)",
-   "company": "Block Labs",
-   "location": "Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Greece, Ireland, Italy, Kosovo, Malta, Montenegro, Portugal, Romania, Serbia, Spain",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-11-30",
-   "url": "https://himalayas.app/companies/block-labs/jobs/senior-backend-engineer-go-7610157949",
-   "summary": "About Block Labs Block Labs is a premier technology studio operating at the bleeding edge of Web3, Artificial Intelligence, and iGaming . We don't just ship features; we engineer high-scale, production-grade platforms that power the next generation of digital products. We are a collective of senior engineers, product strategists, and builders who refuse to compromise on architecture. Whether we are designing autonomous multi-agent AI systems, building decentralized financial infrastructure, or architecting high-frequency iGaming platforms, our standard is excellence. We move fast, but we build"
-  },
-  {
-   "id": "habr:https://career.habr.com/vacancies/1000169395",
-   "source": "habr",
-   "title": "Требуется «Senior Backend Developer (Go)» (Москва)",
-   "company": "",
-   "location": "",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-24",
-   "url": "https://career.habr.com/vacancies/1000169395",
-   "summary": "Компания «Джум Маркет» ищет хорошего специалиста на вакансию «Senior Backend Developer (Go)». Москва (Россия). Полный рабочий день. Можно удалённо. Требуемые навыки: #senior, #Golang, #MongoDB, #Yandex.Cloud, #Redis, #ApacheKafka, #Docker, #Kubernetes, #Grafana."
-  },
-  {
-   "id": "djinni:https://djinni.co/jobs/863660-senior-go-developer/",
-   "source": "djinni",
-   "title": "Senior Go Developer",
-   "company": "",
-   "location": "",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-24",
-   "url": "https://djinni.co/jobs/863660-senior-go-developer/",
-   "summary": "UVIK Software is looking for a Senior Go Developer to join an international client’s engineering team. We are looking for an engineer with strong backend expertise and hands-on experience in high-load systems, database scaling, and performance optimization. A deep understanding of Go, engineering autonomy, and the ability to articulate and justify technical decisions are essential. 📄 Requirements: Proven senior-level expertise in Go (Golang) development. Hands-on experience developing and maintaining high-load production systems. Experience working with real-world performance and scalability m"
-  },
-  {
-   "id": "djinni:https://djinni.co/jobs/863650-senior-go-developer/",
-   "source": "djinni",
-   "title": "Senior Go Developer",
-   "company": "",
-   "location": "",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-24",
-   "url": "https://djinni.co/jobs/863650-senior-go-developer/",
-   "summary": "UVIK Software is looking for a Senior Go Developer to join an international client’s engineering team. We are looking for an engineer with strong backend expertise and hands-on experience in high-load systems, database scaling, and performance optimization. A deep understanding of Go, engineering autonomy, and the ability to articulate and justify technical decisions are essential. Requirements Proven senior-level expertise in Go (Golang) development. Hands-on experience developing and maintaining high-load production systems. Experience working with real-world performance and scalability metr"
-  },
-  {
-   "id": "djinni:https://djinni.co/jobs/863612-golang-team-lead/",
-   "source": "djinni",
-   "title": "Golang Team Lead",
-   "company": "",
-   "location": "",
-   "format": "",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-24",
-   "url": "https://djinni.co/jobs/863612-golang-team-lead/",
-   "summary": "Infingame is an iGaming aggregator that gives online casino operators a single point of access to a broad range of games and gaming services, connecting them with more than 200 content suppliers worldwide. Built with performance and stability at its core, our platform delivers fast spin times and reliable connections across global markets — making us a trusted partner for operators with international ambitions. Recognized within the gaming industry, including a shortlist for “Aggregator of the Year” at the SiGMA World Balkans & CIS Awards, we focus on building stable, flexible infrastructure t"
-  }
- ]
+ "count": 0,
+ "vacancies": []
 }
