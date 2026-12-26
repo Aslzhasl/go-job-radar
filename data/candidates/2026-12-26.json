@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17982654841411ce6c504076dddba008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179829157019140854e1c9c4e709d007\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17982654848888b18d8176ce6486a002\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17982915709254ef61aca0bb859a0007\"}"
   },
   {
    "source": "Habr Career",
@@ -57,7 +57,7 @@
    "source": "Jobicy",
    "ok": true,
    "found": 5,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Tabby (сайт)",
@@ -102,6 +102,20 @@
    "new": 0
   }
  ],
- "count": 0,
- "vacancies": []
+ "count": 1,
+ "vacancies": [
+  {
+   "id": "jobicy:171767",
+   "source": "jobicy",
+   "title": "Senior Backend Software Engineer | Identity Foundations",
+   "company": "Wellhub",
+   "location": "Brazil",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-26",
+   "url": "https://jobicy.com/jobs/171767-senior-backend-software-engineer-identity-foundations-2",
+   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re on a mission to make every company a wellness company. We believe work should be fulfilling, inspiring, and balanced. Here, you’ll find a team that values wellbeing, collaboration, and different perspectives, where passio"
+  }
+ ]
 }
