@@ -1,15 +1,15 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798224566767cfcbc60afc5adbf1003\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17982654841411ce6c504076dddba008\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17982245674852553a95ee815d529003\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17982654848888b18d8176ce6486a002\"}"
   },
   {
    "source": "Habr Career",
@@ -57,7 +57,7 @@
    "source": "Jobicy",
    "ok": true,
    "found": 5,
-   "new": 1
+   "new": 0
   },
   {
    "source": "Tabby (сайт)",
@@ -102,20 +102,6 @@
    "new": 0
   }
  ],
- "count": 1,
- "vacancies": [
-  {
-   "id": "jobicy:171527",
-   "source": "jobicy",
-   "title": "Staff Software Engineer",
-   "company": "saas.group",
-   "location": "EMEA",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-25",
-   "url": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
-   "summary": "This role is part of our Prerender team, one of our growing brands at saas.group . For nearly a decade, Prerender has empowered marketers to create dynamic, complex sites at scale, making their JavaScript websites easily indexable by search engines. We eliminate indexing and crawling limitations, allowing our customers to gain the upper-hand on HTML sites and rank higher on SERPs. More than 100,000 websites around the globe trust Prerender to serve more than 2.7 billion web pages to crawlers to improve organic search ranking. Profile Overview As a Staff Engineer at Prerender , you amplify effe"
-  }
- ]
+ "count": 0,
+ "vacancies": []
 }
