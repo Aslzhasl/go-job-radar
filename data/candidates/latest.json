@@ -1,15 +1,15 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798322483236db5a81d47cf99b3d006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798351112800fc142b7a5f97d3fe000\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798322484378771040a27a910e16007\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798351113840966272974be2f5d8000\"}"
   },
   {
    "source": "Habr Career",
@@ -56,8 +56,8 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 6,
-   "new": 1
+   "found": 5,
+   "new": 0
   },
   {
    "source": "Tabby (сайт)",
@@ -102,33 +102,6 @@
    "new": 0
   }
  ],
- "count": 2,
- "vacancies": [
-  {
-   "id": "jobicy:171767",
-   "source": "jobicy",
-   "title": "Senior Backend Software Engineer | Identity Foundations",
-   "company": "Wellhub",
-   "location": "Brazil",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-26",
-   "url": "https://jobicy.com/jobs/171767-senior-backend-software-engineer-identity-foundations-2",
-   "summary": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple subscription. Headquartered in NYC with team members in Europe, North America and South America, we’re on a mission to make every company a wellness company. We believe work should be fulfilling, inspiring, and balanced. Here, you’ll find a team that values wellbeing, collaboration, and different perspectives, where passio"
-  },
-  {
-   "id": "jobicy:171824",
-   "source": "jobicy",
-   "title": "Senior Software Engineer (AI Tooling Platform)",
-   "company": "Nebius",
-   "location": "Europe",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-26",
-   "url": "https://jobicy.com/jobs/171824-senior-software-engineer-ai-tooling-platform",
-   "summary": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI. Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs acr"
-  }
- ]
+ "count": 0,
+ "vacancies": []
 }
