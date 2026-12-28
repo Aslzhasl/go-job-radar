@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-28",
+ "sources": [
+  {
+   "source": "hh.kz (Казахстан)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179844092610086deceeac078a106002\"}"
+  },
+  {
+   "source": "hh (удалённо, любая страна)",
+   "ok": false,
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798440926613137980cbee0bbf0b006\"}"
+  },
+  {
+   "source": "Habr Career",
+   "ok": true,
+   "found": 16,
+   "new": 0
+  },
+  {
+   "source": "Djinni",
+   "ok": true,
+   "found": 17,
+   "new": 0
+  },
+  {
+   "source": "We Work Remotely",
+   "ok": true,
+   "found": 1,
+   "new": 0
+  },
+  {
+   "source": "Remotive",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RemoteOK",
+   "ok": true,
+   "found": 3,
+   "new": 0
+  },
+  {
+   "source": "GitHub Careers",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Himalayas",
+   "ok": true,
+   "found": 20,
+   "new": 0
+  },
+  {
+   "source": "Jobicy",
+   "ok": true,
+   "found": 7,
+   "new": 2
+  },
+  {
+   "source": "Tabby (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "XM (сайт)",
+   "ok": true,
+   "found": 5,
+   "new": 0
+  },
+  {
+   "source": "Gcore (сайт)",
+   "ok": true,
+   "found": 3,
+   "new": 0
+  },
+  {
+   "source": "JustMarkets (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "RubyLabs (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Woven by Toyota (сайт)",
+   "ok": true,
+   "found": 0,
+   "new": 0
+  },
+  {
+   "source": "Canonical (сайт)",
+   "ok": true,
+   "found": 31,
+   "new": 0
+  }
+ ],
+ "count": 2,
+ "vacancies": [
+  {
+   "id": "jobicy:172332",
+   "source": "jobicy",
+   "title": "Software Engineer, Security Observability",
+   "company": "OpenAI",
+   "location": "USA",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-28",
+   "url": "https://jobicy.com/jobs/172332-software-engineer-security-observability-2",
+   "summary": "About the Team Security is at the foundation of OpenAI ’s mission to ensure that artificial general intelligence benefits all of humanity. The Security team protects OpenAI’s technology, people, and products. We are technical in what we build but are operational in how we do our work, and are committed to supporting all products and research at OpenAI. Our Security team tenets include: prioritizing for impact, enabling researchers, preparing for future transformative technologies, and engaging a robust security culture. About the Role We are seeking a Software Engineer, Security Observability "
+  },
+  {
+   "id": "jobicy:172292",
+   "source": "jobicy",
+   "title": "Senior Backend Engineer",
+   "company": "TeamSnap",
+   "location": "USA",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-27",
+   "url": "https://jobicy.com/jobs/172292-senior-backend-engineer-23",
+   "summary": "🌎 About Us TeamSnap is made up of innovators, technologists, builders, and problem-solvers shaping the future of youth sports. We’ve been setting the standard in youth sports technology since we were founded in 2009. We hire for big ideas and tiny egos — which is part of how we landed on Outside Magazine's Best Places to Work , Built In's 100 Best Remote-First Places to Work and, for several years running, Sports Business Journal’s Best Places to Work in Sports . TeamSnap is seeking a Senior Software Engineer (Backend) interested in working across the stack to join our fully distributed engine"
+  }
+ ]
+}
