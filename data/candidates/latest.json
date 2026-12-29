@@ -1,15 +1,15 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798497684125c19b35d5be064ba7003\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798528978848fe984a75cdd41f00006\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"17984976846785bbdfcfc27713792008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179852897947951a5708b0df98ef5006\"}"
   },
   {
    "source": "Habr Career",
@@ -102,33 +102,6 @@
    "new": 0
   }
  ],
- "count": 2,
- "vacancies": [
-  {
-   "id": "jobicy:172332",
-   "source": "jobicy",
-   "title": "Software Engineer, Security Observability",
-   "company": "OpenAI",
-   "location": "USA",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-28",
-   "url": "https://jobicy.com/jobs/172332-software-engineer-security-observability-2",
-   "summary": "About the Team Security is at the foundation of OpenAI ’s mission to ensure that artificial general intelligence benefits all of humanity. The Security team protects OpenAI’s technology, people, and products. We are technical in what we build but are operational in how we do our work, and are committed to supporting all products and research at OpenAI. Our Security team tenets include: prioritizing for impact, enabling researchers, preparing for future transformative technologies, and engaging a robust security culture. About the Role We are seeking a Software Engineer, Security Observability "
-  },
-  {
-   "id": "jobicy:172292",
-   "source": "jobicy",
-   "title": "Senior Backend Engineer",
-   "company": "TeamSnap",
-   "location": "USA",
-   "format": "remote",
-   "experience": "",
-   "salary": "",
-   "published": "2026-12-27",
-   "url": "https://jobicy.com/jobs/172292-senior-backend-engineer-23",
-   "summary": "🌎 About Us TeamSnap is made up of innovators, technologists, builders, and problem-solvers shaping the future of youth sports. We’ve been setting the standard in youth sports technology since we were founded in 2009. We hire for big ideas and tiny egos — which is part of how we landed on Outside Magazine's Best Places to Work , Built In's 100 Best Remote-First Places to Work and, for several years running, Sports Business Journal’s Best Places to Work in Sports . TeamSnap is seeking a Senior Software Engineer (Backend) interested in working across the stack to join our fully distributed engine"
-  }
- ]
+ "count": 0,
+ "vacancies": []
 }
