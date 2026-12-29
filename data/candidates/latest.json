@@ -4,24 +4,24 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798528978848fe984a75cdd41f00006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798574904214000ce1d6966f6383000\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179852897947951a5708b0df98ef5006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798574904988db5abeda66fc2c4f003\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
-   "found": 16,
+   "found": 15,
    "new": 0
   },
   {
    "source": "Djinni",
    "ok": true,
    "found": 17,
-   "new": 0
+   "new": 1
   },
   {
    "source": "We Work Remotely",
@@ -51,13 +51,13 @@
    "source": "Himalayas",
    "ok": true,
    "found": 20,
-   "new": 0
+   "new": 1
   },
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 7,
-   "new": 0
+   "found": 8,
+   "new": 1
   },
   {
    "source": "Tabby (сайт)",
@@ -86,8 +86,8 @@
   {
    "source": "RubyLabs (сайт)",
    "ok": true,
-   "found": 0,
-   "new": 0
+   "found": 1,
+   "new": 1
   },
   {
    "source": "Woven by Toyota (сайт)",
@@ -102,6 +102,59 @@
    "new": 0
   }
  ],
- "count": 0,
- "vacancies": []
+ "count": 4,
+ "vacancies": [
+  {
+   "id": "djinni:https://djinni.co/jobs/844885-go-developer/",
+   "source": "djinni",
+   "title": "Go Developer",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-17",
+   "url": "https://djinni.co/jobs/844885-go-developer/",
+   "summary": "Go Developer (Middle) Salary range: $500 - $1500 Location: Ukraine (Remote) Employment type: Full-time Experience: 1+ year A small, high-performing team is looking for a Middle Go Developer to support an experienced Senior Developer. Our project is growing, and the workload is increasing, so we are seeking a reliable specialist ready to dive into backend service development, write clean code, and grow alongside the team. What you will be doing: Developing and supporting microservices in Go Designing and optimizing REST APIs / gRPC Participating in architectural discussions with the Senior Engi"
+  },
+  {
+   "id": "himalayas:https://himalayas.app/companies/lwsa/jobs/bling-desenvolvedor-pleno-golang-plataforma-remoto",
+   "source": "himalayas",
+   "title": "Bling | Desenvolvedor Pleno|Golang |Plataforma |Remoto",
+   "company": "LWSA",
+   "location": "Brazil",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-29",
+   "url": "https://himalayas.app/companies/lwsa/jobs/bling-desenvolvedor-pleno-golang-plataforma-remoto",
+   "summary": "🔍 Sobre a área: Você fará parte de uma squad de plataforma no Bling, um time que atua com metodologia Kanban e possui alta autonomia para organizar seu board e priorizar projetos. O foco do time é garantir a escalabilidade, segurança e modernização da nossa arquitetura, trabalhando de forma colaborativa e multidisciplinar com times de SRE, Engenharia de Dados e Segurança. 💼 Responsabilidades e atividades do dia a dia: Desenvolver, arquitetar e sustentar serviços e componentes distribuídos de alto rendimento utilizando Golang; Colaborar na construção de uma arquitetura distribuída baseada em mi"
+  },
+  {
+   "id": "jobicy:173086",
+   "source": "jobicy",
+   "title": "Software Engineering Manager, Managed Gateways SREs",
+   "company": "Kong Inc.",
+   "location": "USA",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-29",
+   "url": "https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres",
+   "summary": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to make an impact. If you're ready to take on meaningful challenges, do work that matters, and help build what comes next for technology, we'd love to meet you. Location:Washington The Mission: As a Senior Software Engineering Manager for Managed Gateways SREs, you will lead the charge in defining the reliability, scalabilit"
+  },
+  {
+   "id": "ashby-ruby-labs:db6b25c2-5013-46cb-8d95-1adf3fee09c1",
+   "source": "ashby-ruby-labs",
+   "title": "Senior Backend Engineer",
+   "company": "RubyLabs",
+   "location": "European Union (remote)",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-29",
+   "url": "https://jobs.ashbyhq.com/ruby-labs/db6b25c2-5013-46cb-8d95-1adf3fee09c1",
+   "summary": "ABOUT US Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individuals to join us. Learn more about our story at: https://rubylabs.com/about-us/ ABOUT THE ROLE RubyLabs is hiring a Senior Backend Engineer to design, build and scale the backend systems behind Use.ai http://Use.ai, our AI assistant product. You will own features from start to fin"
+  }
+ ]
 }
