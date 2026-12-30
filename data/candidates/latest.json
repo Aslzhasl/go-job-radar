@@ -4,17 +4,17 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798613283452bc6dbe4fed7fd200005\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179865974029113cf58e206b311b0008\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798613284128534208ebeeb25802007\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798659740926885b313c89982bec005\"}"
   },
   {
    "source": "Habr Career",
    "ok": true,
-   "found": 15,
+   "found": 14,
    "new": 0
   },
   {
@@ -56,8 +56,8 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 6,
-   "new": 0
+   "found": 7,
+   "new": 1
   },
   {
    "source": "Tabby (сайт)",
@@ -102,6 +102,20 @@
    "new": 0
   }
  ],
- "count": 0,
- "vacancies": []
+ "count": 1,
+ "vacancies": [
+  {
+   "id": "jobicy:173348",
+   "source": "jobicy",
+   "title": "Senior Backend Engineer",
+   "company": "Monzo",
+   "location": "UK",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-30",
+   "url": "https://jobicy.com/jobs/173348-senior-backend-engineer",
+   "summary": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on"
+  }
+ ]
 }
