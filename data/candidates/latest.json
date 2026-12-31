@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798699668707253ab7d65d6f8aa1002\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798747099698f6bf4e14dfc6ca0b008\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179869966921540498a23e23485ba002\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798747100488f8a79adff91bdce8002\"}"
   },
   {
    "source": "Habr Career",
@@ -20,13 +20,13 @@
   {
    "source": "Djinni",
    "ok": true,
-   "found": 17,
-   "new": 0
+   "found": 18,
+   "new": 1
   },
   {
    "source": "We Work Remotely",
    "ok": true,
-   "found": 1,
+   "found": 0,
    "new": 0
   },
   {
@@ -56,7 +56,7 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 8,
+   "found": 9,
    "new": 1
   },
   {
@@ -102,7 +102,7 @@
    "new": 0
   }
  ],
- "count": 1,
+ "count": 3,
  "vacancies": [
   {
    "id": "jobicy:173568",
@@ -116,6 +116,32 @@
    "published": "2026-12-30",
    "url": "https://jobicy.com/jobs/173568-senior-software-engineer-2",
    "summary": "Job Title: Senior Software Engineer Location: USA (Remote or Regional Office) Reports To: Senior VP of Engineering About Cyware : Cyware delivers an innovative approach to cybersecurity that unifies threat intelligence, automation, threat response, and vulnerability management with data insights gleaned from assets, users, malware, attackers, and vulnerabilities. Cyware’s Cyber Fusion platform integrates SOAR and TIP technology, enabling collaboration across siloed security teams. Cyware is widely deployed by enterprises, government agencies, and MSSPs, and is the leading threat intelligence s"
+  },
+  {
+   "id": "djinni:https://djinni.co/jobs/864034-go-backend-developer-product-support/",
+   "source": "djinni",
+   "title": "Go Backend Developer — Product Support",
+   "company": "",
+   "location": "",
+   "format": "",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-31",
+   "url": "https://djinni.co/jobs/864034-go-backend-developer-product-support/",
+   "summary": "We are looking for a Go backend developer to support an existing production project, fix issues, and implement small to medium-sized changes. Main Responsibilities Understand the existing Go codebase and make changes safely Add and modify REST API endpoints Work with PostgreSQL: SQL queries, schema changes, and migrations Maintain background jobs and external integrations Work with Docker / docker-compose Perform deployments and rollbacks using the existing Git / CI/CD process Analyse logs and troubleshoot application issues Add and maintain unit and integration tests Main Tech Stack Go, REST "
+  },
+  {
+   "id": "jobicy:173786",
+   "source": "jobicy",
+   "title": "Golang Software Engineer, Commercial Systems",
+   "company": "Canonical",
+   "location": "EMEA",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2026-12-31",
+   "url": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2",
+   "summary": "Canonical is a leading provider of open-source software and operating systems for global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in more than 80 countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting lo"
   }
  ]
 }
