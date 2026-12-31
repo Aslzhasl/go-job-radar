@@ -1,15 +1,15 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "sources": [
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179865974029113cf58e206b311b0008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798699668707253ab7d65d6f8aa1002\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798659740926885b313c89982bec005\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179869966921540498a23e23485ba002\"}"
   },
   {
    "source": "Habr Career",
@@ -56,7 +56,7 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 7,
+   "found": 8,
    "new": 1
   },
   {
@@ -105,17 +105,17 @@
  "count": 1,
  "vacancies": [
   {
-   "id": "jobicy:173348",
+   "id": "jobicy:173568",
    "source": "jobicy",
-   "title": "Senior Backend Engineer",
-   "company": "Monzo",
-   "location": "UK",
+   "title": "Senior Software Engineer",
+   "company": "Cyware",
+   "location": "USA",
    "format": "remote",
    "experience": "",
    "salary": "",
    "published": "2026-12-30",
-   "url": "https://jobicy.com/jobs/173348-senior-backend-engineer",
-   "summary": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on"
+   "url": "https://jobicy.com/jobs/173568-senior-software-engineer-2",
+   "summary": "Job Title: Senior Software Engineer Location: USA (Remote or Regional Office) Reports To: Senior VP of Engineering About Cyware : Cyware delivers an innovative approach to cybersecurity that unifies threat intelligence, automation, threat response, and vulnerability management with data insights gleaned from assets, users, malware, attackers, and vulnerabilities. Cyware’s Cyber Fusion platform integrates SOAR and TIP technology, enabling collaboration across siloed security teams. Cyware is widely deployed by enterprises, government agencies, and MSSPs, and is the leading threat intelligence s"
   }
  ]
 }
