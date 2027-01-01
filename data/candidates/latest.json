@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798787592350d7cabdb5a8234b97004\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798833670297f4a6f6367481b5eb007\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179878759314898f830eeabc3b8bd006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798833671050fcb96be8476efb95008\"}"
   },
   {
    "source": "Habr Career",
@@ -56,7 +56,7 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 9,
+   "found": 8,
    "new": 0
   },
   {
