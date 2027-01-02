@@ -4,12 +4,12 @@
   {
    "source": "hh.kz (Казахстан)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798872259257c3adc6540c742745006\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179891482299532638b5c98e6694e008\"}"
   },
   {
    "source": "hh (удалённо, любая страна)",
    "ok": false,
-   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"179887225992089375600b9802d3b008\"}"
+   "error": "RuntimeError: HTTP 403: {\"errors\":[{\"type\":\"forbidden\"}],\"request_id\":\"1798914823654b746cf6ca5451bd2002\"}"
   },
   {
    "source": "Habr Career",
@@ -56,8 +56,8 @@
   {
    "source": "Jobicy",
    "ok": true,
-   "found": 8,
-   "new": 0
+   "found": 7,
+   "new": 1
   },
   {
    "source": "Tabby (сайт)",
@@ -102,6 +102,20 @@
    "new": 0
   }
  ],
- "count": 0,
- "vacancies": []
+ "count": 1,
+ "vacancies": [
+  {
+   "id": "jobicy:174525",
+   "source": "jobicy",
+   "title": "Software Engineer in Hardware Infrastructure",
+   "company": "Nebius",
+   "location": "Europe",
+   "format": "remote",
+   "experience": "",
+   "salary": "",
+   "published": "2027-01-02",
+   "url": "https://jobicy.com/jobs/174525-software-engineer-in-hardware-infrastructure",
+   "summary": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI. Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs acr"
+  }
+ ]
 }
